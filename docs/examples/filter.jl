@@ -1,0 +1,25 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+using WaveEnvelopes, LinearAlgebra
+wide = Zakharov(length=2000, modes=1:200, points=1201)
+cut = Zakharov(length=2000, modes=1:79, points=1201)
+κ = 2π / 50
+field(x) = (0.50 + 0.10*cos(κ*x/10)) * cis(κ*x) + 0.04*cis(2π*x/20)
+seed = coefficients(wide, field)
+η = surface_elevation(wide, seed)
+Ψ = surface_potential(wide, seed)
+a = coefficients(wide, η, Ψ)
+@assert a ≈ seed
+b = coefficients(cut, wide, a)
+@assert b ≈ coefficients(cut, η, Ψ)
+gap_pct(x, y) = round(100 * norm(x - y) / norm(y); sigdigits=3)
+initial = surface_elevation(cut, b)
+println("Initial    ", gap_pct(initial, η), " %")
+
+t = 20 * 2π / sqrt(wide.gravity * κ)
+evolve!(a, wide, t; rtol=1e-9)
+evolve!(b, cut, t; rtol=1e-9)
+early = surface_elevation(cut, b)
+late = surface_elevation(cut, coefficients(cut, wide, a))
+full = surface_elevation(wide, a)
+println("Full       ", gap_pct(early, full), " %")
+println("Same band  ", gap_pct(early, late), " %")

@@ -1,0 +1,6 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+# The saved tables belong to the book, even where a list above hides the folders of this name.
+!/data/
+/build/
+/data/field.csv
+__pycache__/

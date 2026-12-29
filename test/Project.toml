@@ -1,0 +1,39 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+[deps]
+Aqua = "4c88cf16-eb10-579e-8560-4a9242c79595"
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+DoubleFloats = "497a8b3b-efae-58df-a0af-a86822472b78"
+ExplicitImports = "7d51a73a-1435-4ff3-83d9-f097790105c7"
+FFTW = "7a1cc6ca-52ef-59f5-83cd-3a7055c09341"
+GenericFFT = "a8297547-1b15-4a5a-a998-a2ac5f1cef28"
+JLArrays = "27aeb0d3-9eb9-45fb-866b-73c2ecf80fcb"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+WaterWaveBase = "afd7bf03-9ec5-4f70-bbf0-93a12d007ba5"
+WaterWaveBenchmarks = "353f8271-4301-45a6-b50a-29583dde0af5"
+WaterWaveTestSuite = "a9ddfc89-8379-4b0a-b837-3f8d1184d7ea"
+WaveEnvelopes = "a0308b35-836b-4027-8b8a-1973adc92b87"
+WaveTimeSteppers = "e71bfc26-e85f-4b0d-938c-f5d036c101d7"
+
+[sources]
+WaveEnvelopes = {path = ".."}
+
+[compat]
+Aqua = "0.8.19"
+Documenter = "1.20"
+DoubleFloats = "1.12, 2"
+ExplicitImports = "1.15"
+FFTW = "1.10"
+GenericFFT = "0.1.7"
+JLArrays = "0.5.1"
+LinearAlgebra = "1.10"
+Random = "1.10"
+Test = "1.10"
+WaterWaveBase = "0.1"
+WaterWaveBenchmarks = "0.1"
+WaterWaveTestSuite = "0.1"
+WaveEnvelopes = "0.1"
+WaveTimeSteppers = "0.1, 0.2, 0.3"
+julia = "1.10"

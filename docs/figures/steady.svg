@@ -1,0 +1,537 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 197.67976" role="img" aria-label="Left, the soliton of Schrödinger has become lower, wider and leans forward after a hundred periods in the water. Right, the group of Dysthe has kept its height and its shape." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="steady-figure_1">
+  <g id="steady-patch_1">
+   <path d="M 0 197.67976  L 439.67952 197.67976  L 439.67952 0  L 0 0  L 0 197.67976  z " fill="none" />
+  </g>
+  <g id="steady-axes_1">
+   <g id="steady-patch_2">
+    <path d="M 36.356328 163.353119  L 221.216434 163.353119  L 221.216434 40.39197  L 36.356328 40.39197  L 36.356328 163.353119  z " fill="none" />
+   </g>
+   <g id="steady-matplotlib.axis_1">
+    <g id="steady-xtick_1">
+     <g id="steady-line2d_1">
+      <defs>
+       <path id="steady-m6913333308" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#steady-m6913333308" x="36.356328" y="163.353119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="steady-text_1">
+      
+      <g transform="translate(27.093828 176.483823) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="steady-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="steady-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+        <path id="steady-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#steady-LinLibertineO-2212" />
+       <use xlink:href="#steady-LinLibertineO-34" transform="translate(54.999985 0)" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(101.499969 0)" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(147.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-xtick_2">
+     <g id="steady-line2d_2">
+      <g>
+       <use xlink:href="#steady-m6913333308" x="82.571355" y="163.353119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="steady-text_2">
+      
+      <g transform="translate(73.308855 176.483823) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="steady-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#steady-LinLibertineO-2212" />
+       <use xlink:href="#steady-LinLibertineO-32" transform="translate(54.999985 0)" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(101.499969 0)" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(147.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-xtick_3">
+     <g id="steady-line2d_3">
+      <g>
+       <use xlink:href="#steady-m6913333308" x="128.786381" y="163.353119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="steady-text_3">
+      
+      <g transform="translate(126.553881 176.483823) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#steady-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-xtick_4">
+     <g id="steady-line2d_4">
+      <g>
+       <use xlink:href="#steady-m6913333308" x="175.001408" y="163.353119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="steady-text_4">
+      
+      <g transform="translate(168.351408 176.483823) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#steady-LinLibertineO-32" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(46.499985 0)" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(92.999969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-xtick_5">
+     <g id="steady-line2d_5">
+      <g>
+       <use xlink:href="#steady-m6913333308" x="221.216434" y="163.353119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="steady-text_5">
+      
+      <g transform="translate(214.566434 176.483823) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#steady-LinLibertineO-34" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(46.499985 0)" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(92.999969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-text_6">
+     
+     <g transform="translate(57.549623 190.141088) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="steady-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#steady-LinLibertineO-50" />
+      <use xlink:href="#steady-LinLibertineO-6f" transform="translate(54.099991 0)" />
+      <use xlink:href="#steady-LinLibertineO-73" transform="translate(104.499985 0)" />
+      <use xlink:href="#steady-LinLibertineO-69" transform="translate(143.499969 0)" />
+      <use xlink:href="#steady-LinLibertineO-74" transform="translate(170.59996 0)" />
+      <use xlink:href="#steady-LinLibertineO-69" transform="translate(202.199951 0)" />
+      <use xlink:href="#steady-LinLibertineO-6f" transform="translate(229.299942 0)" />
+      <use xlink:href="#steady-LinLibertineO-6e" transform="translate(279.699936 0)" />
+      <use xlink:href="#steady-LinLibertineO-20" transform="translate(333.899933 0)" />
+      <use xlink:href="#steady-LinLibertineO-69" transform="translate(358.899918 0)" />
+      <use xlink:href="#steady-LinLibertineO-6e" transform="translate(385.999908 0)" />
+      <use xlink:href="#steady-LinLibertineO-20" transform="translate(440.199905 0)" />
+      <use xlink:href="#steady-LinLibertineO-74" transform="translate(465.19989 0)" />
+      <use xlink:href="#steady-LinLibertineO-68" transform="translate(496.799881 0)" />
+      <use xlink:href="#steady-LinLibertineO-65" transform="translate(550.599869 0)" />
+      <use xlink:href="#steady-LinLibertineO-20" transform="translate(595.299866 0)" />
+      <use xlink:href="#steady-LinLibertineO-6d" transform="translate(620.29985 0)" />
+      <use xlink:href="#steady-LinLibertineO-6f" transform="translate(699.299835 0)" />
+      <use xlink:href="#steady-LinLibertineO-76" transform="translate(749.699829 0)" />
+      <use xlink:href="#steady-LinLibertineO-69" transform="translate(799.399826 0)" />
+      <use xlink:href="#steady-LinLibertineO-6e" transform="translate(826.499817 0)" />
+      <use xlink:href="#steady-LinLibertineO-67" transform="translate(880.699814 0)" />
+      <use xlink:href="#steady-LinLibertineO-20" transform="translate(930.699799 0)" />
+      <use xlink:href="#steady-LinLibertineO-66" transform="translate(955.699783 0)" />
+      <use xlink:href="#steady-LinLibertineO-72" transform="translate(986.699768 0)" />
+      <use xlink:href="#steady-LinLibertineO-61" transform="translate(1023.899765 0)" />
+      <use xlink:href="#steady-LinLibertineO-6d" transform="translate(1069.599762 0)" />
+      <use xlink:href="#steady-LinLibertineO-65" transform="translate(1148.599747 0)" />
+      <use xlink:href="#steady-LinLibertineO-20" transform="translate(1193.299744 0)" />
+      <use xlink:href="#steady-LinLibertineO-28" transform="translate(1218.299728 0)" />
+      <use xlink:href="#steady-LinLibertineO-6d" transform="translate(1248.099716 0)" />
+      <use xlink:href="#steady-LinLibertineO-29" transform="translate(1327.099701 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="steady-matplotlib.axis_2">
+    <g id="steady-ytick_1">
+     <g id="steady-line2d_6">
+      <defs>
+       <path id="steady-mbc49e4fd24" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#steady-mbc49e4fd24" x="36.356328" y="163.353119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="steady-text_7">
+      
+      <g transform="translate(18.931328 166.668471) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="steady-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#steady-LinLibertineO-30" />
+       <use xlink:href="#steady-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-ytick_2">
+     <g id="steady-line2d_7">
+      <g>
+       <use xlink:href="#steady-mbc49e4fd24" x="36.356328" y="126.920186" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="steady-text_8">
+      
+      <g transform="translate(18.931328 130.235538) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#steady-LinLibertineO-30" />
+       <use xlink:href="#steady-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#steady-LinLibertineO-34" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-ytick_3">
+     <g id="steady-line2d_8">
+      <g>
+       <use xlink:href="#steady-mbc49e4fd24" x="36.356328" y="90.487253" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="steady-text_9">
+      
+      <g transform="translate(18.931328 93.802605) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="steady-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#steady-LinLibertineO-30" />
+       <use xlink:href="#steady-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#steady-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-ytick_4">
+     <g id="steady-line2d_9">
+      <g>
+       <use xlink:href="#steady-mbc49e4fd24" x="36.356328" y="54.05432" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="steady-text_10">
+      
+      <g transform="translate(18.931328 57.369671) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="steady-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#steady-LinLibertineO-31" />
+       <use xlink:href="#steady-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#steady-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-text_11">
+     
+     <g transform="translate(12.473672 133.240474) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="steady-LinLibertineO-41" d="M 1683 1811  C 1542 1811 1498 1830 1517 1894  L 2176 3552  L 2214 3552  L 2816 1811  L 1683 1811  z M 992 506  L 1344 1434  C 1376 1517 1414 1542 1568 1542  L 2918 1542  L 3290 461  C 3360 237 3117 218 2816 198  C 2778 160 2778 26 2816 -13  C 3053 -6 3405 0 3654 0  C 3917 0 4160 -6 4384 -13  C 4422 26 4422 160 4384 198  C 4134 218 3917 237 3808 550  L 2490 4211  C 2394 4154 2221 4083 2138 4083  L 685 653  C 518 256 320 218 45 198  C 6 160 6 26 45 -13  C 211 -6 416 0 614 0  C 877 0 1197 -6 1434 -13  C 1472 26 1472 160 1434 198  C 1190 211 890 237 992 506  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+       <path id="steady-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#steady-LinLibertineO-41" />
+      <use xlink:href="#steady-LinLibertineO-6d" transform="translate(69.499985 0)" />
+      <use xlink:href="#steady-LinLibertineO-70" transform="translate(148.499969 0)" />
+      <use xlink:href="#steady-LinLibertineO-6c" transform="translate(200.399963 0)" />
+      <use xlink:href="#steady-LinLibertineO-69" transform="translate(226.799957 0)" />
+      <use xlink:href="#steady-LinLibertineO-74" transform="translate(253.899948 0)" />
+      <use xlink:href="#steady-LinLibertineO-75" transform="translate(285.499939 0)" />
+      <use xlink:href="#steady-LinLibertineO-64" transform="translate(338.59993 0)" />
+      <use xlink:href="#steady-LinLibertineO-65" transform="translate(389.199921 0)" />
+      <use xlink:href="#steady-LinLibertineO-20" transform="translate(433.899918 0)" />
+      <use xlink:href="#steady-LinLibertineO-28" transform="translate(458.899902 0)" />
+      <use xlink:href="#steady-LinLibertineO-6d" transform="translate(488.69989 0)" />
+      <use xlink:href="#steady-LinLibertineO-29" transform="translate(567.699875 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="steady-line2d_10">
+    <path d="M -1 163.347826  L 51.376212 163.329358  L 73.328349 163.004517  L 79.105228 162.626627  L 83.72673 162.164421  L 86.615169 161.671548  L 89.503609 160.977159  L 92.392048 160.064279  L 94.702799 159.090095  L 96.435863 158.144631  L 98.168926 156.968377  L 99.90199 155.531133  L 101.635053 153.800758  L 103.368117 151.72205  L 105.10118 149.203694  L 106.834244 146.1248  L 108.567307 142.357555  L 110.30037 137.788507  L 112.033434 132.321231  L 113.766497 125.861428  L 115.499561 118.309551  L 117.232624 109.595945  L 118.965688 99.775595  L 124.742566 65.646866  L 125.897942 60.743117  L 126.47563 58.809341  L 127.053318 57.267761  L 127.631005 56.14601  L 128.208693 55.464561  L 128.786381 55.235996  L 129.364069 55.464561  L 129.941757 56.14601  L 130.519445 57.267761  L 131.097132 58.809341  L 132.252508 63.035252  L 133.407884 68.53532  L 135.140947 78.407706  L 140.340138 109.595945  L 142.073201 118.309551  L 143.806265 125.861428  L 145.539328 132.321231  L 147.272392 137.788507  L 149.005455 142.357555  L 150.738519 146.1248  L 152.471582 149.203694  L 154.204646 151.72205  L 155.937709 153.800758  L 157.670773 155.531133  L 159.403836 156.968377  L 161.1369 158.144631  L 162.869963 159.090095  L 165.180714 160.064279  L 168.069154 160.977159  L 170.957593 161.671548  L 173.846032 162.164421  L 177.889847 162.580646  L 184.822101 163.029099  L 192.332043 163.199817  L 200.99736 163.290586  L 276.674466 163.347272  L 348.885445 163.347205  L 359.861514 163.346925  L 359.861514 163.346925  " clip-path="url(#steady-p86c6300088)" fill="none" stroke-dasharray="5.18,2.24" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.4" />
+   </g>
+   <g id="steady-line2d_11">
+    <path d="M -1 163.116851  L 3.428122 162.766568  L 5.738873 162.952487  L 8.049624 163.282319  L 10.360376 162.932248  L 12.671127 162.717462  L 14.404191 162.757724  L 16.714942 163.065401  L 17.870318 163.257118  L 19.025693 163.134155  L 21.914132 162.656482  L 23.647196 162.564027  L 25.380259 162.665563  L 28.846386 163.141723  L 30.57945 162.827611  L 32.890201 162.413944  L 34.623265 162.322488  L 36.356328 162.460512  L 39.822455 162.880167  L 41.555519 162.583258  L 43.86627 162.176457  L 45.599333 162.077131  L 47.910085 162.229858  L 50.798524 162.457327  L 52.531587 162.297135  L 56.575402 161.712562  L 58.886154 161.638711  L 65.818408 161.711258  L 73.328349 161.136323  L 76.216788 161.304313  L 79.682915 161.515005  L 81.993667 161.43551  L 85.459794 161.048823  L 93.547423 159.915853  L 95.858175 159.398439  L 97.591238 158.825829  L 99.324302 158.0475  L 101.057365 157.057068  L 103.368117 155.446558  L 105.678868 153.566782  L 107.989619 151.433186  L 110.30037 148.973417  L 112.033434 146.82807  L 113.766497 144.340993  L 115.499561 141.435426  L 117.232624 138.044159  L 118.965688 134.116904  L 120.698751 129.626101  L 122.431815 124.569952  L 124.742566 116.99429  L 127.053318 108.574218  L 129.941757 97.152241  L 133.407884 83.298224  L 135.140947 77.301219  L 136.296323 74.05735  L 137.451699 71.594487  L 138.029386 70.689821  L 138.607074 70.015921  L 139.184762 69.579667  L 139.76245 69.385825  L 140.340138 69.43706  L 140.917826 69.733917  L 141.495513 70.274781  L 142.073201 71.055754  L 143.228577 73.309223  L 144.383953 76.404205  L 145.539328 80.193445  L 147.272392 86.754574  L 153.04927 109.680582  L 155.360021 117.652387  L 157.670773 124.640773  L 159.403836 129.250915  L 161.1369 133.345564  L 162.869963 136.941622  L 164.603027 140.048947  L 166.33609 142.680894  L 168.069154 144.867892  L 169.802217 146.666059  L 171.535281 148.153204  L 173.846032 149.796741  L 176.734471 151.517172  L 179.62291 152.973032  L 181.933662 153.919084  L 184.244413 154.633384  L 187.132852 155.23962  L 198.108921 156.958604  L 203.308111 157.601967  L 207.929614 157.946094  L 218.905683 158.670579  L 228.148688 159.345018  L 250.100826 160.370609  L 255.300016 160.501141  L 265.120709 160.671451  L 281.295968 161.257137  L 291.694349 161.391763  L 312.491111 161.891885  L 333.865561 162.140773  L 341.953191 162.310841  L 349.463133 162.331307  L 359.861514 162.366848  L 359.861514 162.366848  " clip-path="url(#steady-p86c6300088)" fill="none" stroke="#17365d" stroke-width="1.7" stroke-linecap="square" />
+   </g>
+   <g id="steady-patch_3">
+    <path d="M 36.356328 163.353119  L 36.356328 40.39197  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="steady-patch_4">
+    <path d="M 36.356328 163.353119  L 221.216434 163.353119  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="steady-text_12">
+    
+    <g transform="translate(36.356328 34.39197) scale(0.11 -0.11)" fill="#1c1c1c">
+     <defs>
+      <path id="steady-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+      <path id="steady-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      <path id="steady-LinLibertineO-f6" d="M 774 3680  C 774 3514 909 3379 1075 3379  C 1242 3379 1376 3514 1376 3680  C 1376 3846 1242 3987 1075 3987  C 909 3987 774 3846 774 3680  z M 1856 3680  C 1856 3514 1990 3379 2157 3379  C 2323 3379 2458 3514 2458 3680  C 2458 3846 2323 3987 2157 3987  C 1990 3987 1856 3846 1856 3680  z M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#steady-LinLibertineO-53" />
+     <use xlink:href="#steady-LinLibertineO-63" transform="translate(48.499985 0)" />
+     <use xlink:href="#steady-LinLibertineO-68" transform="translate(91.299973 0)" />
+     <use xlink:href="#steady-LinLibertineO-72" transform="translate(145.09996 0)" />
+     <use xlink:href="#steady-LinLibertineO-f6" transform="translate(182.299957 0)" />
+     <use xlink:href="#steady-LinLibertineO-64" transform="translate(232.699951 0)" />
+     <use xlink:href="#steady-LinLibertineO-69" transform="translate(283.299942 0)" />
+     <use xlink:href="#steady-LinLibertineO-6e" transform="translate(310.399933 0)" />
+     <use xlink:href="#steady-LinLibertineO-67" transform="translate(364.59993 0)" />
+     <use xlink:href="#steady-LinLibertineO-65" transform="translate(414.599915 0)" />
+     <use xlink:href="#steady-LinLibertineO-72" transform="translate(459.299911 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="steady-axes_2">
+   <g id="steady-patch_5">
+    <path d="M 243.129414 163.353119  L 427.98952 163.353119  L 427.98952 40.39197  L 243.129414 40.39197  L 243.129414 163.353119  z " fill="none" />
+   </g>
+   <g id="steady-matplotlib.axis_3">
+    <g id="steady-xtick_6">
+     <g id="steady-line2d_12">
+      <g>
+       <use xlink:href="#steady-m6913333308" x="243.129414" y="163.353119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="steady-text_13">
+      
+      <g transform="translate(233.866914 176.483823) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#steady-LinLibertineO-2212" />
+       <use xlink:href="#steady-LinLibertineO-34" transform="translate(54.999985 0)" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(101.499969 0)" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(147.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-xtick_7">
+     <g id="steady-line2d_13">
+      <g>
+       <use xlink:href="#steady-m6913333308" x="289.344441" y="163.353119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="steady-text_14">
+      
+      <g transform="translate(280.081941 176.483823) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#steady-LinLibertineO-2212" />
+       <use xlink:href="#steady-LinLibertineO-32" transform="translate(54.999985 0)" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(101.499969 0)" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(147.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-xtick_8">
+     <g id="steady-line2d_14">
+      <g>
+       <use xlink:href="#steady-m6913333308" x="335.559467" y="163.353119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="steady-text_15">
+      
+      <g transform="translate(333.326967 176.483823) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#steady-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-xtick_9">
+     <g id="steady-line2d_15">
+      <g>
+       <use xlink:href="#steady-m6913333308" x="381.774494" y="163.353119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="steady-text_16">
+      
+      <g transform="translate(375.124494 176.483823) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#steady-LinLibertineO-32" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(46.499985 0)" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(92.999969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-xtick_10">
+     <g id="steady-line2d_16">
+      <g>
+       <use xlink:href="#steady-m6913333308" x="427.98952" y="163.353119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="steady-text_17">
+      
+      <g transform="translate(421.33952 176.483823) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#steady-LinLibertineO-34" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(46.499985 0)" />
+       <use xlink:href="#steady-LinLibertineO-30" transform="translate(92.999969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-text_18">
+     
+     <g transform="translate(264.322709 190.141088) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#steady-LinLibertineO-50" />
+      <use xlink:href="#steady-LinLibertineO-6f" transform="translate(54.099991 0)" />
+      <use xlink:href="#steady-LinLibertineO-73" transform="translate(104.499985 0)" />
+      <use xlink:href="#steady-LinLibertineO-69" transform="translate(143.499969 0)" />
+      <use xlink:href="#steady-LinLibertineO-74" transform="translate(170.59996 0)" />
+      <use xlink:href="#steady-LinLibertineO-69" transform="translate(202.199951 0)" />
+      <use xlink:href="#steady-LinLibertineO-6f" transform="translate(229.299942 0)" />
+      <use xlink:href="#steady-LinLibertineO-6e" transform="translate(279.699936 0)" />
+      <use xlink:href="#steady-LinLibertineO-20" transform="translate(333.899933 0)" />
+      <use xlink:href="#steady-LinLibertineO-69" transform="translate(358.899918 0)" />
+      <use xlink:href="#steady-LinLibertineO-6e" transform="translate(385.999908 0)" />
+      <use xlink:href="#steady-LinLibertineO-20" transform="translate(440.199905 0)" />
+      <use xlink:href="#steady-LinLibertineO-74" transform="translate(465.19989 0)" />
+      <use xlink:href="#steady-LinLibertineO-68" transform="translate(496.799881 0)" />
+      <use xlink:href="#steady-LinLibertineO-65" transform="translate(550.599869 0)" />
+      <use xlink:href="#steady-LinLibertineO-20" transform="translate(595.299866 0)" />
+      <use xlink:href="#steady-LinLibertineO-6d" transform="translate(620.29985 0)" />
+      <use xlink:href="#steady-LinLibertineO-6f" transform="translate(699.299835 0)" />
+      <use xlink:href="#steady-LinLibertineO-76" transform="translate(749.699829 0)" />
+      <use xlink:href="#steady-LinLibertineO-69" transform="translate(799.399826 0)" />
+      <use xlink:href="#steady-LinLibertineO-6e" transform="translate(826.499817 0)" />
+      <use xlink:href="#steady-LinLibertineO-67" transform="translate(880.699814 0)" />
+      <use xlink:href="#steady-LinLibertineO-20" transform="translate(930.699799 0)" />
+      <use xlink:href="#steady-LinLibertineO-66" transform="translate(955.699783 0)" />
+      <use xlink:href="#steady-LinLibertineO-72" transform="translate(986.699768 0)" />
+      <use xlink:href="#steady-LinLibertineO-61" transform="translate(1023.899765 0)" />
+      <use xlink:href="#steady-LinLibertineO-6d" transform="translate(1069.599762 0)" />
+      <use xlink:href="#steady-LinLibertineO-65" transform="translate(1148.599747 0)" />
+      <use xlink:href="#steady-LinLibertineO-20" transform="translate(1193.299744 0)" />
+      <use xlink:href="#steady-LinLibertineO-28" transform="translate(1218.299728 0)" />
+      <use xlink:href="#steady-LinLibertineO-6d" transform="translate(1248.099716 0)" />
+      <use xlink:href="#steady-LinLibertineO-29" transform="translate(1327.099701 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="steady-matplotlib.axis_4">
+    <g id="steady-ytick_5">
+     <g id="steady-line2d_17">
+      <g>
+       <use xlink:href="#steady-mbc49e4fd24" x="243.129414" y="163.353119" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-ytick_6">
+     <g id="steady-line2d_18">
+      <g>
+       <use xlink:href="#steady-mbc49e4fd24" x="243.129414" y="126.920186" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-ytick_7">
+     <g id="steady-line2d_19">
+      <g>
+       <use xlink:href="#steady-mbc49e4fd24" x="243.129414" y="90.487253" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+    <g id="steady-ytick_8">
+     <g id="steady-line2d_20">
+      <g>
+       <use xlink:href="#steady-mbc49e4fd24" x="243.129414" y="54.05432" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="steady-line2d_21">
+    <path d="M 104.484335 163.332546  L 270.280742 163.227044  L 276.05762 163.095134  L 280.101435 163.012215  L 288.189065 162.3779  L 291.077504 162.046304  L 293.388255 161.569331  L 297.43207 160.442747  L 300.320509 159.438845  L 302.053573 158.613437  L 303.786636 157.525152  L 305.5197 156.156205  L 307.252763 154.528692  L 308.985827 152.645924  L 310.71889 150.437752  L 312.451954 147.751256  L 313.607329 145.603474  L 314.762705 143.118169  L 316.495769 138.708715  L 318.228832 133.470595  L 319.961896 127.395756  L 321.694959 120.40085  L 323.428023 112.315671  L 325.161086 103.004593  L 327.471837 88.946448  L 330.360277 71.065501  L 331.515652 64.90257  L 332.671028 59.876445  L 333.248716 57.896371  L 333.826404 56.318933  L 334.404091 55.171746  L 334.981779 54.475135  L 335.559467 54.241536  L 336.137155 54.475135  L 336.714843 55.171746  L 337.292531 56.318933  L 337.870218 57.896371  L 339.025594 62.225046  L 340.18097 67.865066  L 341.914033 77.984808  L 345.957848 103.004593  L 347.690911 112.315671  L 349.423975 120.40085  L 351.157038 127.395756  L 352.890102 133.470595  L 354.623165 138.708715  L 356.356229 143.118169  L 358.089292 146.717251  L 359.822356 149.604586  L 361.555419 151.952132  L 363.288483 153.931061  L 365.021546 155.641245  L 366.75461 157.099275  L 368.487673 158.282039  L 370.220737 159.189226  L 372.531488 160.07615  L 376.575303 161.272344  L 379.463742 161.945059  L 381.774494 162.274862  L 389.284435 162.88357  L 392.750562 163.080855  L 416.435763 163.323449  L 426.256457 163.324415  L 440.67952 163.321767  L 440.67952 163.321767  " clip-path="url(#steady-p94cd73d644)" fill="none" stroke-dasharray="5.18,2.24" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.4" />
+   </g>
+   <g id="steady-line2d_22">
+    <path d="M 104.484335 163.268486  L 116.615779 163.299065  L 122.970345 163.280791  L 139.145604 163.265149  L 181.894504 162.950676  L 239.085599 163.137207  L 250.639356 163.097912  L 256.993922 163.059817  L 268.547679 162.868594  L 284.14525 162.82953  L 291.077504 162.782565  L 293.388255 162.586421  L 295.699007 162.187197  L 298.587446 161.46891  L 300.898197 160.709209  L 303.208948 159.692266  L 304.942012 158.695868  L 306.675075 157.462725  L 308.408139 155.964871  L 310.141202 154.16465  L 311.874266 151.995279  L 313.607329 149.362596  L 315.340393 146.15244  L 317.073456 142.249556  L 318.80652 137.543298  L 320.539583 131.925328  L 322.272647 125.285288  L 324.00571 117.514874  L 325.738774 108.542986  L 327.471837 98.388314  L 330.360277 79.600825  L 332.09334 68.525978  L 333.248716 62.111927  L 334.404091 57.026489  L 334.981779 55.102759  L 335.559467 53.639869  L 336.137155 52.663616  L 336.714843 52.191913  L 337.292531 52.235033  L 337.870218 52.795523  L 338.447906 53.867636  L 339.025594 55.43629  L 339.603282 57.475751  L 340.758658 62.805457  L 341.914033 69.425433  L 344.802472 88.222799  L 347.113224 102.602396  L 348.846287 112.180736  L 350.579351 120.585835  L 352.312414 127.834907  L 354.045478 134.001933  L 355.778541 139.184486  L 357.511605 143.491804  L 359.244668 147.045886  L 360.977732 149.972191  L 362.710795 152.391311  L 364.443859 154.39859  L 366.176922 156.062614  L 367.909986 157.427907  L 369.643049 158.534728  L 371.9538 159.687619  L 374.264552 160.580328  L 377.152991 161.448616  L 380.04143 162.072542  L 383.507557 162.546378  L 389.284435 163.069849  L 392.750562 163.171427  L 401.41588 163.147869  L 411.236573 163.117275  L 423.368017 163.150505  L 436.07715 163.230403  L 440.67952 163.199844  L 440.67952 163.199844  " clip-path="url(#steady-p94cd73d644)" fill="none" stroke="#17365d" stroke-width="1.7" stroke-linecap="square" />
+   </g>
+   <g id="steady-patch_6">
+    <path d="M 243.129414 163.353119  L 243.129414 40.39197  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="steady-patch_7">
+    <path d="M 243.129414 163.353119  L 427.98952 163.353119  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="steady-text_19">
+    
+    <g transform="translate(243.129414 34.39197) scale(0.11 -0.11)" fill="#1c1c1c">
+     <defs>
+      <path id="steady-LinLibertineO-44" d="M 1222 538  L 1222 3610  C 1222 3834 1446 3923 1760 3923  C 3142 3923 3597 2803 3597 1818  C 3597 525 2822 205 1920 205  C 1293 205 1222 333 1222 538  z M 947 4128  C 717 4128 378 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1190 0 1459 -13 2118 -13  C 3021 -13 4211 397 4211 1971  C 4211 3162 3232 4141 2003 4141  C 1549 4141 1197 4128 947 4128  z " transform="scale(0.015625)" />
+      <path id="steady-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#steady-LinLibertineO-44" />
+     <use xlink:href="#steady-LinLibertineO-79" transform="translate(70.099991 0)" />
+     <use xlink:href="#steady-LinLibertineO-73" transform="translate(121.599976 0)" />
+     <use xlink:href="#steady-LinLibertineO-74" transform="translate(160.59996 0)" />
+     <use xlink:href="#steady-LinLibertineO-68" transform="translate(192.199951 0)" />
+     <use xlink:href="#steady-LinLibertineO-65" transform="translate(245.999939 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="steady-legend_1">
+   <g id="steady-line2d_23">
+    <path d="M 104.667104 10.925  L 116.067104 10.925  L 127.467104 10.925  " fill="none" stroke-dasharray="5.18,2.24" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.4" />
+   </g>
+   <g id="steady-text_20">
+    
+    <g transform="translate(133.167104 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+     <use xlink:href="#steady-LinLibertineO-53" />
+     <use xlink:href="#steady-LinLibertineO-74" transform="translate(48.499985 0)" />
+     <use xlink:href="#steady-LinLibertineO-61" transform="translate(80.099976 0)" />
+     <use xlink:href="#steady-LinLibertineO-72" transform="translate(125.799973 0)" />
+     <use xlink:href="#steady-LinLibertineO-74" transform="translate(162.999969 0)" />
+    </g>
+   </g>
+   <g id="steady-line2d_24">
+    <path d="M 164.00351 10.925  L 175.40351 10.925  L 186.80351 10.925  " fill="none" stroke="#17365d" stroke-width="1.7" stroke-linecap="square" />
+   </g>
+   <g id="steady-text_21">
+    
+    <g transform="translate(192.50351 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="steady-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#steady-LinLibertineO-41" />
+     <use xlink:href="#steady-LinLibertineO-66" transform="translate(69.499985 0)" />
+     <use xlink:href="#steady-LinLibertineO-74" transform="translate(100.499969 0)" />
+     <use xlink:href="#steady-LinLibertineO-65" transform="translate(132.09996 0)" />
+     <use xlink:href="#steady-LinLibertineO-72" transform="translate(176.799957 0)" />
+     <use xlink:href="#steady-LinLibertineO-20" transform="translate(213.999954 0)" />
+     <use xlink:href="#steady-LinLibertineO-61" transform="translate(238.999939 0)" />
+     <use xlink:href="#steady-LinLibertineO-20" transform="translate(284.699936 0)" />
+     <use xlink:href="#steady-LinLibertineO-68" transform="translate(309.699921 0)" />
+     <use xlink:href="#steady-LinLibertineO-75" transform="translate(363.499908 0)" />
+     <use xlink:href="#steady-LinLibertineO-6e" transform="translate(416.599899 0)" />
+     <use xlink:href="#steady-LinLibertineO-64" transform="translate(470.799896 0)" />
+     <use xlink:href="#steady-LinLibertineO-72" transform="translate(521.399887 0)" />
+     <use xlink:href="#steady-LinLibertineO-65" transform="translate(558.599884 0)" />
+     <use xlink:href="#steady-LinLibertineO-64" transform="translate(603.299881 0)" />
+     <use xlink:href="#steady-LinLibertineO-20" transform="translate(653.899872 0)" />
+     <use xlink:href="#steady-LinLibertineO-70" transform="translate(678.899857 0)" />
+     <use xlink:href="#steady-LinLibertineO-65" transform="translate(730.79985 0)" />
+     <use xlink:href="#steady-LinLibertineO-72" transform="translate(775.499847 0)" />
+     <use xlink:href="#steady-LinLibertineO-69" transform="translate(812.699844 0)" />
+     <use xlink:href="#steady-LinLibertineO-6f" transform="translate(839.799835 0)" />
+     <use xlink:href="#steady-LinLibertineO-64" transform="translate(890.199829 0)" />
+     <use xlink:href="#steady-LinLibertineO-73" transform="translate(940.79982 0)" />
+     <use xlink:href="#steady-LinLibertineO-20" transform="translate(979.799805 0)" />
+     <use xlink:href="#steady-LinLibertineO-69" transform="translate(1004.799789 0)" />
+     <use xlink:href="#steady-LinLibertineO-6e" transform="translate(1031.89978 0)" />
+     <use xlink:href="#steady-LinLibertineO-20" transform="translate(1086.099777 0)" />
+     <use xlink:href="#steady-LinLibertineO-74" transform="translate(1111.099762 0)" />
+     <use xlink:href="#steady-LinLibertineO-68" transform="translate(1142.699753 0)" />
+     <use xlink:href="#steady-LinLibertineO-65" transform="translate(1196.499741 0)" />
+     <use xlink:href="#steady-LinLibertineO-20" transform="translate(1241.199738 0)" />
+     <use xlink:href="#steady-LinLibertineO-77" transform="translate(1266.199722 0)" />
+     <use xlink:href="#steady-LinLibertineO-61" transform="translate(1340.899704 0)" />
+     <use xlink:href="#steady-LinLibertineO-74" transform="translate(1386.599701 0)" />
+     <use xlink:href="#steady-LinLibertineO-65" transform="translate(1418.199692 0)" />
+     <use xlink:href="#steady-LinLibertineO-72" transform="translate(1462.899689 0)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="steady-p86c6300088">
+   <rect x="36.356328" y="40.39197" width="184.860106" height="122.961149" />
+  </clipPath>
+  <clipPath id="steady-p94cd73d644">
+   <rect x="243.129414" y="40.39197" width="184.860106" height="122.961149" />
+  </clipPath>
+ </defs>
+</svg>

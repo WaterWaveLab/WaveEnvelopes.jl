@@ -1,0 +1,11 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+quantity,value
+carrierError,9.934979458254731e-14
+exchange,0.07700730006380882
+remainder,1.3877787807814417e-17
+packetError,5.512201303855548e-9
+breatherError,4.701195001448385e-12
+returnError,1.9471281116294018e-11
+samplePower,0.15915344136353385
+powerError,0.007817059323488931
+exactPower,0.1596206964010689

@@ -1,0 +1,31 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# WaveEnvelopes.jl
+
+> Follow narrow-band and broadband weakly nonlinear surface waves across sixteen models: dimensionless cubic Schrödinger and Majda–McLaughlin–Tabak equations, unidirectional gravity envelopes (Dysthe, Dyachenko–Zakharov, Zakharov), two-dimensional Davey–Stewartson packets, spatial flume and shoaling equations, crossing seas, vorticity and sheared currents, viscous–wind Dysthe, capillary–gravity envelopes, Wilton ripples and long–short resonance.
+
+Use Julia 1.10 or later with WaveEnvelopes in the active environment. The floating-point type of `length` or `period` sets the working precision across `Float32`, `Float64`, `Double64` and `BigFloat` (load `GenericFFT` for extended precision). Lengths are in metres, times in seconds, densities in kg/m³ and surface tension in N/m.
+
+```julia
+using WaveEnvelopes
+p = CubicSchroedinger(points=31)
+a = coefficients(p, x -> cis(x))
+evolve!(a, p, 1.0; step=1/64)
+@assert envelope(p, a)[1] ≈ cis(0.5)
+```
+
+For unidirectional temporal gravity waves in metres choose `Dysthe(length=2000, waves=40, modes=61)`, `DyachenkoZakharov(length=2000, modes=20:80)` on deep water, or `Zakharov(length=2000, modes=20:80, depth=30)` at any depth. Transfer free waves between equations with `coefficients(target, source, a)` and reconstruct bound harmonics with `surface_elevation(p, a)`. Below `κd ≈ 1.363` collinear modulations stabilise in one dimension, whereas oblique two-dimensional sidebands still grow in `DaveyStewartson(length=(Lx, Ly), waves=..., modes=(Mx, My), depth=...)`.
+
+For wavemaker records of `period` seconds marching in metres of fetch, choose `SpatialDysthe` (`order=3|4`, `form=:hamiltonian|:elevation`), broadband `SpatialZakharov`, or variable-bed `ShoalingDysthe(period=..., waves=..., modes=..., depth=x -> ...)`. Inspect local bed kinematics with `bathymetry`, `local_wavenumber`, `shoaling_factor` and `solve_wavenumber`, and pass `x=fetch` to downstream diagnostics.
+
+For intersecting wave trains choose `CrossingSeas` (1D or 2D, `order=3|4`). For linear vertical shear `U(z) = U₀ + Ωz` choose `VorticityEnvelope`. For collinear fetch currents `U(x)` (guarded against wave blocking `U + w′ ⩽ 0`, inspected with `current_carrier`) or 2D lateral jets `U(y)` (`shear=:doppler|:full`) choose `CurrentEnvelope`. For selective viscous damping and Jeffreys–Miles sheltering wind choose `ViscousWindDysthe` with `spectral_mean` and `budget`. For capillary–gravity waves choose `CapillaryGravityNLS`; strict mode redirects near Wilton second-harmonic resonance (`wilton_wavenumber`) to `WiltonRipple` and near `c_g = √(gd)` to `LongShortResonance`.
+
+## Documentation and tutorials
+
+- [Examples and overview](README.md)
+- [Checks and conventions](AGENTS.md)
+- [Tutorial 1: Focusing, model choice and band cutoffs](docs/src/tutorial-focusing.md)
+- [Tutorial 2: Two-dimensional packets, wave flumes and shoaling](docs/src/tutorial-flume.md)
+- [Tutorial 3: Crossing seas, vorticity and currents](docs/src/tutorial-ocean.md)
+- [Tutorial 4: Wind, viscosity, surface tension and quadratic resonances](docs/src/tutorial-resonances.md)
+- [Public exports](src/WaveEnvelopes.jl)

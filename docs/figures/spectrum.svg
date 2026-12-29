@@ -1,0 +1,892 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 208.47976" role="img" aria-label="Power per sign in two short seas. Multiplying by wavenumber would flatten an inverse first power. The falling ends feel the sink." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="spectrum-figure_1">
+  <g id="spectrum-patch_1">
+   <path d="M 0 208.47976  L 439.67952 208.47976  L 439.67952 0  L 0 0  L 0 208.47976  z " fill="none" />
+  </g>
+  <g id="spectrum-axes_1">
+   <g id="spectrum-patch_2">
+    <path d="M 41.191328 174.299135  L 217.07702 174.299135  L 217.07702 30.029665  L 41.191328 30.029665  L 41.191328 174.299135  z " fill="none" />
+   </g>
+   <g id="spectrum-matplotlib.axis_1">
+    <g id="spectrum-xtick_1">
+     <g id="spectrum-line2d_1">
+      <defs>
+       <path id="spectrum-m6913333308" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#spectrum-m6913333308" x="103.270629" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_1">
+      
+      <g transform="translate(97.143129 187.429838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="spectrum-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="spectrum-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(0 0.276563)" />
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(46.499985 0.276563)" />
+       <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(93.75411 30.442188) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_2">
+     <g id="spectrum-line2d_2">
+      <g>
+       <use xlink:href="#spectrum-m6913333308" x="189.34288" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_2">
+      
+      <g transform="translate(183.21538 187.429838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="spectrum-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#spectrum-LinLibertineO-32" transform="translate(93.75411 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_3">
+     <g id="spectrum-line2d_3">
+      <defs>
+       <path id="spectrum-m031c398233" d="M 0 0  L 0 1.8  " stroke-width="0.5" />
+      </defs>
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="43.108708" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_4">
+     <g id="spectrum-line2d_4">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="58.265279" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_5">
+     <g id="spectrum-line2d_5">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="69.019037" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_6">
+     <g id="spectrum-line2d_6">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="77.3603" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_7">
+     <g id="spectrum-line2d_7">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="84.175608" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_8">
+     <g id="spectrum-line2d_8">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="89.937869" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_9">
+     <g id="spectrum-line2d_9">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="94.929366" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_10">
+     <g id="spectrum-line2d_10">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="99.332179" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_11">
+     <g id="spectrum-line2d_11">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="129.180958" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_12">
+     <g id="spectrum-line2d_12">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="144.337529" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_13">
+     <g id="spectrum-line2d_13">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="155.091288" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_14">
+     <g id="spectrum-line2d_14">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="163.432551" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_15">
+     <g id="spectrum-line2d_15">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="170.247859" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_16">
+     <g id="spectrum-line2d_16">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="176.01012" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_17">
+     <g id="spectrum-line2d_17">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="181.001617" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_18">
+     <g id="spectrum-line2d_18">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="185.40443" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_19">
+     <g id="spectrum-line2d_19">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="215.253209" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-text_3">
+     
+     <g transform="translate(94.904174 200.982104) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="spectrum-LinLibertineO-57" d="M 5184 3616  L 4179 832  L 4160 845  L 3283 3546  C 3168 3885 3398 3910 3616 3930  C 3654 3968 3654 4102 3616 4141  C 3354 4134 3072 4128 2816 4128  C 2605 4128 2381 4134 2176 4141  C 2138 4102 2138 3968 2176 3930  C 2515 3910 2656 3706 2714 3546  L 2861 3123  C 2880 3046 2906 2982 2906 2925  C 2906 2854 2893 2803 2848 2701  L 2016 819  L 1990 826  L 1056 3661  C 979 3885 1152 3917 1376 3930  C 1414 3968 1414 4102 1376 4141  C 1165 4134 883 4128 634 4128  C 410 4128 224 4134 38 4141  C 0 4102 0 3968 38 3930  C 326 3910 371 3898 493 3558  L 1696 96  C 1728 -6 1760 -77 1837 -77  C 1920 -77 1952 -13 2003 96  L 2957 2240  C 3008 2368 3034 2400 3066 2400  C 3091 2400 3117 2330 3155 2221  L 3891 96  C 3923 -13 3962 -77 4038 -77  C 4109 -77 4154 -6 4186 90  L 5472 3539  C 5549 3757 5670 3910 6022 3930  C 6061 3968 6061 4102 6022 4141  C 5837 4134 5632 4128 5466 4128  C 5299 4128 5018 4134 4762 4141  C 4723 4102 4723 3968 4762 3930  C 5024 3910 5280 3885 5184 3616  z " transform="scale(0.015625)" />
+       <path id="spectrum-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="spectrum-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+       <path id="spectrum-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="spectrum-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="spectrum-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+       <path id="spectrum-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="spectrum-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+       <path id="spectrum-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="spectrum-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="spectrum-LinLibertineOI-6b" d="M 563 461  C 538 333 486 173 486 109  C 486 0 544 -64 749 -64  C 992 -64 992 224 1037 461  L 1274 1498  C 1325 1517 1370 1517 1414 1517  C 1466 1517 1510 1472 1542 1414  C 1658 1210 1728 883 1856 595  C 2067 134 2227 -64 2490 -64  C 2707 -64 2931 134 3136 493  C 3091 544 3066 576 2995 576  C 2867 390 2733 269 2662 269  C 2534 269 2496 378 2432 512  C 2253 864 2170 1114 2080 1293  C 1978 1491 1939 1581 1728 1638  L 1728 1664  L 2061 1958  C 2374 2240 2547 2355 2675 2355  C 2842 2355 2816 2266 3034 2266  C 3123 2266 3328 2387 3328 2586  C 3328 2765 3187 2810 3014 2810  C 2810 2810 2419 2566 1958 2157  L 1702 1933  C 1594 1843 1459 1741 1325 1741  L 1786 3731  C 1882 4147 1946 4403 1946 4403  C 1946 4448 1926 4467 1869 4467  C 1696 4403 1235 4320 973 4301  L 954 4147  C 954 4128 960 4115 986 4115  L 1184 4102  C 1267 4102 1318 4064 1318 3923  C 1318 3853 1306 3744 1274 3603  L 563 461  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#spectrum-LinLibertineO-57" transform="translate(0 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-61" transform="translate(95.099991 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-76" transform="translate(140.799988 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-65" transform="translate(190.499985 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-6e" transform="translate(235.199982 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-75" transform="translate(289.399979 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-6d" transform="translate(342.499969 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-62" transform="translate(421.499954 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-65" transform="translate(470.799942 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-72" transform="translate(515.499939 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-20" transform="translate(552.699936 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-20" transform="translate(577.699921 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineOI-6b" transform="translate(602.699905 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="spectrum-matplotlib.axis_2">
+    <g id="spectrum-ytick_1">
+     <g id="spectrum-line2d_20">
+      <defs>
+       <path id="spectrum-mbc49e4fd24" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#spectrum-mbc49e4fd24" x="41.191328" y="167.909215" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_4">
+      
+      <g transform="translate(18.826328 171.224567) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="spectrum-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="spectrum-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#spectrum-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#spectrum-LinLibertineO-34" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_2">
+     <g id="spectrum-line2d_21">
+      <g>
+       <use xlink:href="#spectrum-mbc49e4fd24" x="41.191328" y="126.657835" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_5">
+      
+      <g transform="translate(18.826328 129.973186) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="spectrum-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#spectrum-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#spectrum-LinLibertineO-33" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_3">
+     <g id="spectrum-line2d_22">
+      <g>
+       <use xlink:href="#spectrum-mbc49e4fd24" x="41.191328" y="85.406454" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_6">
+      
+      <g transform="translate(18.826328 88.721806) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#spectrum-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#spectrum-LinLibertineO-32" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_4">
+     <g id="spectrum-line2d_23">
+      <g>
+       <use xlink:href="#spectrum-mbc49e4fd24" x="41.191328" y="44.155074" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_7">
+      
+      <g transform="translate(18.826328 47.470425) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(0 0.276563)" />
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(46.499985 0.276563)" />
+       <use xlink:href="#spectrum-LinLibertineO-2212" transform="translate(93.75411 30.442188) scale(0.7)" />
+       <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(132.254099 30.442188) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_5">
+     <g id="spectrum-line2d_24">
+      <defs>
+       <path id="spectrum-m8b077a8896" d="M 0 0  L -1.8 0  " stroke-width="0.5" />
+      </defs>
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_6">
+     <g id="spectrum-line2d_25">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="171.906887" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_7">
+     <g id="spectrum-line2d_26">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="169.796775" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_8">
+     <g id="spectrum-line2d_27">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="155.491312" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_9">
+     <g id="spectrum-line2d_28">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="148.227305" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_10">
+     <g id="spectrum-line2d_29">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="143.073409" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_11">
+     <g id="spectrum-line2d_30">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="139.075738" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_12">
+     <g id="spectrum-line2d_31">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="135.809402" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_13">
+     <g id="spectrum-line2d_32">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="133.047754" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_14">
+     <g id="spectrum-line2d_33">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="130.655507" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_15">
+     <g id="spectrum-line2d_34">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="128.545394" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_16">
+     <g id="spectrum-line2d_35">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="114.239932" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_17">
+     <g id="spectrum-line2d_36">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="106.975924" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_18">
+     <g id="spectrum-line2d_37">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="101.822029" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_19">
+     <g id="spectrum-line2d_38">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="97.824357" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_20">
+     <g id="spectrum-line2d_39">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="94.558021" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_21">
+     <g id="spectrum-line2d_40">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="91.796374" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_22">
+     <g id="spectrum-line2d_41">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="89.404126" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_23">
+     <g id="spectrum-line2d_42">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="87.294014" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_24">
+     <g id="spectrum-line2d_43">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="72.988551" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_25">
+     <g id="spectrum-line2d_44">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="65.724544" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_26">
+     <g id="spectrum-line2d_45">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="60.570648" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_27">
+     <g id="spectrum-line2d_46">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="56.572977" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_28">
+     <g id="spectrum-line2d_47">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="53.306641" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_29">
+     <g id="spectrum-line2d_48">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="50.544993" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_30">
+     <g id="spectrum-line2d_49">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="48.152745" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_31">
+     <g id="spectrum-line2d_50">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="46.042633" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_32">
+     <g id="spectrum-line2d_51">
+      <g>
+       <use xlink:href="#spectrum-m8b077a8896" x="41.191328" y="31.737171" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-text_8">
+     
+     <g transform="translate(12.327656 132.752213) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="spectrum-LinLibertineO-4d" d="M 4237 742  C 4269 224 4250 218 3834 198  C 3795 160 3795 26 3834 -13  C 4070 -6 4326 0 4518 0  C 4710 0 4998 -6 5216 -13  C 5254 26 5254 160 5216 198  C 4781 218 4755 243 4723 774  L 4531 3469  C 4506 3814 4538 3904 4973 3930  C 5011 3968 5011 4102 4973 4141  L 4134 4128  L 2778 883  C 2752 819 2733 794 2720 794  C 2707 794 2688 826 2669 877  L 1357 4128  L 429 4141  C 390 4102 390 3968 429 3930  C 870 3904 909 3891 864 3411  L 602 774  C 570 390 493 230 128 198  C 90 160 90 26 128 -13  C 320 -6 525 0 678 0  C 832 0 1088 -6 1280 -13  C 1318 26 1318 160 1280 198  C 858 230 819 422 858 787  L 1101 3354  L 1114 3354  L 2438 32  C 2451 -19 2496 -64 2534 -64  C 2573 -64 2598 -19 2624 32  L 4064 3418  L 4077 3418  L 4237 742  z " transform="scale(0.015625)" />
+       <path id="spectrum-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+       <path id="spectrum-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="spectrum-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="spectrum-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#spectrum-LinLibertineO-4d" />
+      <use xlink:href="#spectrum-LinLibertineO-65" transform="translate(83.899994 0)" />
+      <use xlink:href="#spectrum-LinLibertineO-61" transform="translate(128.599991 0)" />
+      <use xlink:href="#spectrum-LinLibertineO-6e" transform="translate(174.299988 0)" />
+      <use xlink:href="#spectrum-LinLibertineO-20" transform="translate(228.499985 0)" />
+      <use xlink:href="#spectrum-LinLibertineO-70" transform="translate(253.499969 0)" />
+      <use xlink:href="#spectrum-LinLibertineO-65" transform="translate(305.399963 0)" />
+      <use xlink:href="#spectrum-LinLibertineO-72" transform="translate(350.09996 0)" />
+      <use xlink:href="#spectrum-LinLibertineO-20" transform="translate(387.299957 0)" />
+      <use xlink:href="#spectrum-LinLibertineO-73" transform="translate(412.299942 0)" />
+      <use xlink:href="#spectrum-LinLibertineO-69" transform="translate(451.299927 0)" />
+      <use xlink:href="#spectrum-LinLibertineO-67" transform="translate(478.399918 0)" />
+      <use xlink:href="#spectrum-LinLibertineO-6e" transform="translate(528.399902 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="spectrum-line2d_52">
+    <path d="M 43.108708 96.821713  L 58.265279 80.498492  L 69.019037 78.995309  L 77.3603 81.981775  L 84.175608 72.207963  L 89.937869 74.326037  L 94.929366 76.599497  L 99.332179 78.367217  L 103.270629 89.954491  L 106.833391 90.678956  L 110.085937 91.625246  L 113.07799 95.081529  L 115.848198 95.915408  L 118.4272 96.003339  L 120.839695 96.65758  L 123.105887 99.914141  L 125.242508 101.90358  L 127.263579 101.01229  L 131.004769 102.398385  L 132.74372 103.60761  L 134.405358 103.330197  L 137.522221 106.285675  L 138.988319 107.894543  L 141.758527 106.996631  L 143.070266 107.609059  L 145.563236 109.077304  L 147.900291 111.546967  L 150.09979 111.522497  L 152.17703 112.946284  L 154.14489 114.087782  L 156.014315 114.290764  L 158.654049 114.70185  L 161.119605 116.288497  L 162.677359 117.202732  L 164.898649 119.327084  L 166.995312 120.29043  L 169.619597 123.056616  L 171.473565 122.035565  L 173.81062 122.536998  L 176.01012 124.497371  L 178.08736 124.965963  L 180.531413 124.693915  L 182.377749 128.988689  L 184.564379 128.136434  L 187.029934 130.01622  L 188.967191 130.112277  L 191.166691 132.351845  L 193.579186 133.938427  L 195.529926 135.370964  L 197.684143 137.519386  L 200.00307 136.709125  L 202.186505 138.668367  L 204.249412 142.096631  L 206.441743 144.179763  L 208.735757 146.505507  L 210.897093 151.301376  L 213.13857 156.887712  L 215.253209 165.376767  " clip-path="url(#spectrum-p07e69ba97d)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+    <defs>
+     <path id="spectrum-me999062d76" d="M 0 2  C 0.530406 2 1.03916 1.789267 1.414214 1.414214  C 1.789267 1.03916 2 0.530406 2 0  C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214  C 1.03916 -1.789267 0.530406 -2 0 -2  C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214  C -1.789267 -1.03916 -2 -0.530406 -2 0  C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214  C -1.03916 1.789267 -0.530406 2 0 2  z " />
+    </defs>
+    <g clip-path="url(#spectrum-p07e69ba97d)">
+     <use xlink:href="#spectrum-me999062d76" x="43.108708" y="96.821713" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#spectrum-me999062d76" x="103.270629" y="89.954491" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#spectrum-me999062d76" x="125.242508" y="101.90358" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#spectrum-me999062d76" x="143.070266" y="107.609059" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#spectrum-me999062d76" x="161.119605" y="116.288497" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#spectrum-me999062d76" x="178.08736" y="124.965963" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#spectrum-me999062d76" x="195.529926" y="135.370964" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#spectrum-me999062d76" x="213.13857" y="156.887712" fill="#ffffff" stroke="#17365d" />
+    </g>
+   </g>
+   <g id="spectrum-line2d_53">
+    <path d="M 43.108708 55.925699  L 58.265279 38.661219  L 69.019037 43.71204  L 77.3603 47.919271  L 84.175608 47.299951  L 89.937869 52.540008  L 94.929366 55.337462  L 99.332179 59.079432  L 103.270629 68.208485  L 106.833391 71.884574  L 110.085937 73.401953  L 113.07799 75.412063  L 115.848198 76.769931  L 118.4272 79.659912  L 120.839695 81.859001  L 123.105887 83.335324  L 125.242508 84.302437  L 127.263579 84.747711  L 131.004769 87.596264  L 132.74372 89.463176  L 134.405358 89.017527  L 137.522221 91.017792  L 138.988319 92.867128  L 141.758527 94.586101  L 143.070266 95.000111  L 145.563236 97.564024  L 147.900291 98.857693  L 150.09979 98.878185  L 152.17703 102.130629  L 154.14489 101.710688  L 156.014315 103.254441  L 158.654049 104.059331  L 161.119605 105.926769  L 162.677359 105.478078  L 164.898649 108.248773  L 166.995312 109.216432  L 169.619597 110.225326  L 171.473565 112.119366  L 173.81062 112.147358  L 176.01012 113.777889  L 178.08736 114.541243  L 180.531413 115.980363  L 182.377749 117.07624  L 184.564379 118.871478  L 187.029934 120.486338  L 188.967191 122.596857  L 191.166691 123.679028  L 193.579186 125.191289  L 195.529926 126.370169  L 197.684143 128.779481  L 200.00307 130.583783  L 202.186505 133.422517  L 204.249412 134.976327  L 206.441743 137.143894  L 208.735757 140.698489  L 210.897093 145.305813  L 213.13857 148.671787  L 215.253209 154.898503  " clip-path="url(#spectrum-p07e69ba97d)" fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+    <defs>
+     <path id="spectrum-md36ac1c7b0" d="M -2 2  L 2 2  L 2 -2  L -2 -2  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#spectrum-p07e69ba97d)">
+     <use xlink:href="#spectrum-md36ac1c7b0" x="43.108708" y="55.925699" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#spectrum-md36ac1c7b0" x="103.270629" y="68.208485" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#spectrum-md36ac1c7b0" x="125.242508" y="84.302437" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#spectrum-md36ac1c7b0" x="143.070266" y="95.000111" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#spectrum-md36ac1c7b0" x="161.119605" y="105.926769" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#spectrum-md36ac1c7b0" x="178.08736" y="114.541243" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#spectrum-md36ac1c7b0" x="195.529926" y="126.370169" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#spectrum-md36ac1c7b0" x="213.13857" y="148.671787" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="spectrum-line2d_54">
+    <path d="M 118.4272 106.975924  L 189.34288 140.963297  " clip-path="url(#spectrum-p07e69ba97d)" fill="none" stroke-dasharray="2,3.3" stroke-dashoffset="0" stroke="#007f86" stroke-width="2" />
+   </g>
+   <g id="spectrum-patch_3">
+    <path d="M 41.191328 174.299135  L 41.191328 30.029665  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="spectrum-patch_4">
+    <path d="M 41.191328 174.299135  L 217.07702 174.299135  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="spectrum-axes_2">
+   <g id="spectrum-patch_5">
+    <path d="M 258.753828 174.299135  L 434.63952 174.299135  L 434.63952 30.029665  L 258.753828 30.029665  L 258.753828 174.299135  z " fill="none" />
+   </g>
+   <g id="spectrum-matplotlib.axis_3">
+    <g id="spectrum-xtick_20">
+     <g id="spectrum-line2d_55">
+      <g>
+       <use xlink:href="#spectrum-m6913333308" x="258.753828" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_9">
+      
+      <g transform="translate(252.626328 187.429838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(0 0.276563)" />
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(46.499985 0.276563)" />
+       <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(93.75411 30.442188) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_21">
+     <g id="spectrum-line2d_56">
+      <g>
+       <use xlink:href="#spectrum-m6913333308" x="396.298459" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_10">
+      
+      <g transform="translate(390.170959 187.429838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#spectrum-LinLibertineO-32" transform="translate(93.75411 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_22">
+     <g id="spectrum-line2d_57">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="300.158888" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_23">
+     <g id="spectrum-line2d_58">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="324.379295" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_24">
+     <g id="spectrum-line2d_59">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="341.563947" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_25">
+     <g id="spectrum-line2d_60">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="354.893399" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_26">
+     <g id="spectrum-line2d_61">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="365.784355" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_27">
+     <g id="spectrum-line2d_62">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="374.992526" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_28">
+     <g id="spectrum-line2d_63">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="382.969007" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-xtick_29">
+     <g id="spectrum-line2d_64">
+      <g>
+       <use xlink:href="#spectrum-m031c398233" x="390.004762" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-text_11">
+     
+     <g transform="translate(312.466674 200.982104) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#spectrum-LinLibertineO-57" transform="translate(0 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-61" transform="translate(95.099991 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-76" transform="translate(140.799988 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-65" transform="translate(190.499985 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-6e" transform="translate(235.199982 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-75" transform="translate(289.399979 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-6d" transform="translate(342.499969 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-62" transform="translate(421.499954 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-65" transform="translate(470.799942 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-72" transform="translate(515.499939 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-20" transform="translate(552.699936 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-20" transform="translate(577.699921 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineOI-6b" transform="translate(602.699905 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="spectrum-matplotlib.axis_4">
+    <g id="spectrum-ytick_33">
+     <g id="spectrum-line2d_65">
+      <g>
+       <use xlink:href="#spectrum-mbc49e4fd24" x="258.753828" y="174.299135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_12">
+      
+      <g transform="translate(236.863828 177.614487) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="spectrum-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#spectrum-LinLibertineO-30" />
+       <use xlink:href="#spectrum-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_34">
+     <g id="spectrum-line2d_66">
+      <g>
+       <use xlink:href="#spectrum-mbc49e4fd24" x="258.753828" y="150.254223" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_13">
+      
+      <g transform="translate(236.863828 153.569575) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="spectrum-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#spectrum-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#spectrum-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_35">
+     <g id="spectrum-line2d_67">
+      <g>
+       <use xlink:href="#spectrum-mbc49e4fd24" x="258.753828" y="126.209312" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_14">
+      
+      <g transform="translate(236.863828 129.524663) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#spectrum-LinLibertineO-30" />
+       <use xlink:href="#spectrum-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(68.499969 0)" />
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_36">
+     <g id="spectrum-line2d_68">
+      <g>
+       <use xlink:href="#spectrum-mbc49e4fd24" x="258.753828" y="102.1644" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_15">
+      
+      <g transform="translate(236.863828 105.479752) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#spectrum-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#spectrum-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_37">
+     <g id="spectrum-line2d_69">
+      <g>
+       <use xlink:href="#spectrum-mbc49e4fd24" x="258.753828" y="78.119489" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_16">
+      
+      <g transform="translate(236.863828 81.43484) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#spectrum-LinLibertineO-30" />
+       <use xlink:href="#spectrum-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#spectrum-LinLibertineO-32" transform="translate(68.499969 0)" />
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_38">
+     <g id="spectrum-line2d_70">
+      <g>
+       <use xlink:href="#spectrum-mbc49e4fd24" x="258.753828" y="54.074577" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_17">
+      
+      <g transform="translate(236.863828 57.389928) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#spectrum-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#spectrum-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#spectrum-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-ytick_39">
+     <g id="spectrum-line2d_71">
+      <g>
+       <use xlink:href="#spectrum-mbc49e4fd24" x="258.753828" y="30.029665" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="spectrum-text_18">
+      
+      <g transform="translate(236.863828 33.345017) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#spectrum-LinLibertineO-30" />
+       <use xlink:href="#spectrum-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#spectrum-LinLibertineO-33" transform="translate(68.499969 0)" />
+       <use xlink:href="#spectrum-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="spectrum-text_19">
+     
+     <g transform="translate(230.406172 130.9869) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="spectrum-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#spectrum-LinLibertineO-4d" transform="translate(0 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-65" transform="translate(83.899994 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-61" transform="translate(128.599991 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-6e" transform="translate(174.299988 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-20" transform="translate(228.499985 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-74" transform="translate(253.499969 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-69" transform="translate(285.09996 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-6d" transform="translate(312.199951 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-65" transform="translate(391.199936 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-73" transform="translate(435.899933 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineO-20" transform="translate(474.899918 0.203125)" />
+      <use xlink:href="#spectrum-LinLibertineOI-6b" transform="translate(499.899902 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="spectrum-line2d_72">
+    <path d="M 162.614257 169.21334  L 186.834664 155.325464  L 204.019317 146.78666  L 217.348769 145.189087  L 228.239724 114.021371  L 237.447895 111.816634  L 245.424376 111.400964  L 252.460131 110.187309  L 258.753828 136.991181  L 264.44717 134.886822  L 269.644783 133.515973  L 274.426124 137.869307  L 278.852955 136.851256  L 282.974235 134.372854  L 286.829436 133.238306  L 290.45084 137.92335  L 293.865191 139.831717  L 297.094889 136.061049  L 303.073362 135.182574  L 305.852229 135.994574  L 308.50755 133.628535  L 313.48834 136.815024  L 315.831184 138.663953  L 320.258014 133.950347  L 322.35419 133.91375  L 326.337991 134.525499  L 330.072637 137.411661  L 333.587466 135.122582  L 336.906924 136.04794  L 340.051591 136.469153  L 343.038957 134.977209  L 347.257289 133.057279  L 351.19728 133.979136  L 353.686593 134.354708  L 357.236244 136.649069  L 360.586741 136.56173  L 364.780383 139.609116  L 367.74305 135.707236  L 371.477696 134.351338  L 374.992526 136.321812  L 378.311984 135.188165  L 382.217615 131.906652  L 385.168085 139.254011  L 388.662349 135.332561  L 392.602339 136.82183  L 395.698103 135.039421  L 399.212933 137.553101  L 403.068134 138.425292  L 406.185443 139.408018  L 409.627911 141.515154  L 413.333587 137.803129  L 416.822747 139.616058  L 420.1193 144.031526  L 423.622675 145.726488  L 427.288541 147.616858  L 430.742386 152.668265  L 434.324296 157.484246  L 437.703518 163.220818  " clip-path="url(#spectrum-pf554f88ca4)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+    <g clip-path="url(#spectrum-pf554f88ca4)">
+     <use xlink:href="#spectrum-me999062d76" x="162.614257" y="169.21334" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#spectrum-me999062d76" x="258.753828" y="136.991181" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#spectrum-me999062d76" x="293.865191" y="139.831717" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#spectrum-me999062d76" x="322.35419" y="133.91375" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#spectrum-me999062d76" x="351.19728" y="133.979136" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#spectrum-me999062d76" x="378.311984" y="135.188165" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#spectrum-me999062d76" x="406.185443" y="139.408018" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#spectrum-me999062d76" x="434.324296" y="157.484246" fill="#ffffff" stroke="#17365d" />
+    </g>
+   </g>
+   <g id="spectrum-line2d_73">
+    <path d="M 162.614257 124.440059  L 183.397535 -1  M 253.753021 -1  L 258.753828 48.707792  L 264.44717 61.776977  L 269.644783 61.516329  L 274.426124 65.085544  L 278.852955 65.269522  L 282.974235 74.8846  L 286.829436 80.506409  L 290.45084 82.527253  L 293.865191 82.235347  L 297.094889 79.506243  L 303.073362 84.929918  L 305.852229 89.939562  L 308.50755 83.883657  L 313.48834 86.403907  L 315.831184 91.853484  L 320.258014 93.63476  L 322.35419 92.662431  L 326.337991 98.668844  L 330.072637 99.398172  L 333.587466 94.949533  L 336.906924 104.341693  L 340.051591 98.811317  L 343.038957 101.492148  L 347.257289 99.597513  L 351.19728 102.403007  L 353.686593 97.442611  L 357.236244 104.424126  L 360.586741 104.278893  L 364.780383 103.299566  L 367.74305 107.174675  L 371.477696 102.955625  L 374.992526 105.214435  L 378.311984 104.313225  L 382.217615 105.351494  L 385.168085 106.158748  L 388.662349 108.942497  L 392.602339 110.503927  L 395.698103 114.577315  L 399.212933 114.670679  L 403.068134 115.844003  L 406.185443 116.634616  L 409.627911 120.900389  L 413.333587 122.926302  L 416.822747 127.817063  L 420.1193 129.260442  L 423.622675 131.982485  L 427.288541 137.401854  L 430.742386 144.070669  L 434.324296 147.700383  L 437.703518 154.416048  " clip-path="url(#spectrum-pf554f88ca4)" fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+    <g clip-path="url(#spectrum-pf554f88ca4)">
+     <use xlink:href="#spectrum-md36ac1c7b0" x="162.614257" y="124.440059" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#spectrum-md36ac1c7b0" x="258.753828" y="48.707792" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#spectrum-md36ac1c7b0" x="293.865191" y="82.235347" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#spectrum-md36ac1c7b0" x="322.35419" y="92.662431" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#spectrum-md36ac1c7b0" x="351.19728" y="102.403007" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#spectrum-md36ac1c7b0" x="378.311984" y="104.313225" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#spectrum-md36ac1c7b0" x="406.185443" y="116.634616" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#spectrum-md36ac1c7b0" x="434.324296" y="147.700383" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="spectrum-patch_6">
+    <path d="M 258.753828 174.299135  L 258.753828 30.029665  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="spectrum-patch_7">
+    <path d="M 258.753828 174.299135  L 434.63952 174.299135  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+  <g id="spectrum-legend_1">
+   <g id="spectrum-line2d_74">
+    <path d="M 135.95476 10.925  L 147.35476 10.925  L 158.75476 10.925  " fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+    <g>
+     <use xlink:href="#spectrum-me999062d76" x="147.35476" y="10.925" fill="#ffffff" stroke="#17365d" />
+    </g>
+   </g>
+   <g id="spectrum-text_20">
+    
+    <g transform="translate(164.45476 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="spectrum-LinLibertineOI-3bb" d="M 3194 384  L 3085 493  C 2918 326 2829 314 2701 314  C 2515 314 2496 531 2451 1370  L 2342 3642  C 2310 4397 1990 4467 1818 4467  C 1581 4467 1344 4269 1133 4026  L 1210 3917  C 1350 4013 1517 4077 1670 4077  C 1837 4077 2035 3942 2080 3059  L 2093 2784  L 134 0  L 262 -77  C 403 -26 563 -6 730 0  L 2112 2323  L 2189 806  C 2214 211 2291 -77 2592 -77  C 2765 -77 3027 134 3194 384  z " transform="scale(0.015625)" />
+      <path id="spectrum-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#spectrum-LinLibertineOI-3bb" transform="translate(0 0.203125)" />
+     <use xlink:href="#spectrum-LinLibertineO-3d" transform="translate(65.059991 0.203125)" />
+     <use xlink:href="#spectrum-LinLibertineO-2212" transform="translate(135.719974 0.203125)" />
+     <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(190.719958 0.203125)" />
+    </g>
+   </g>
+   <g id="spectrum-line2d_75">
+    <path d="M 199.41476 10.925  L 210.81476 10.925  L 222.21476 10.925  " fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+    <g>
+     <use xlink:href="#spectrum-md36ac1c7b0" x="210.81476" y="10.925" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="spectrum-text_21">
+    
+    <g transform="translate(227.91476 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="spectrum-LinLibertineO-2b" d="M 1600 2784  L 1600 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 1600 1446  L 1600 358  C 1600 301 1651 262 1702 262  C 1798 262 1920 346 1920 422  L 1920 1446  L 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 1920 1766  L 1920 2867  C 1920 2931 1862 2957 1811 2957  C 1747 2957 1600 2867 1600 2784  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#spectrum-LinLibertineOI-3bb" transform="translate(0 0.203125)" />
+     <use xlink:href="#spectrum-LinLibertineO-3d" transform="translate(65.059991 0.203125)" />
+     <use xlink:href="#spectrum-LinLibertineO-2b" transform="translate(135.719974 0.203125)" />
+     <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(190.719958 0.203125)" />
+    </g>
+   </g>
+   <g id="spectrum-line2d_76">
+    <path d="M 262.87476 10.925  L 274.27476 10.925  L 285.67476 10.925  " fill="none" stroke-dasharray="2,3.3" stroke-dashoffset="0" stroke="#007f86" stroke-width="2" />
+   </g>
+   <g id="spectrum-text_22">
+    
+    <g transform="translate(291.37476 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+     <use xlink:href="#spectrum-LinLibertineOI-6b" transform="translate(0 0.707813)" />
+     <use xlink:href="#spectrum-LinLibertineO-2212" transform="translate(55.810355 31.442188) scale(0.7)" />
+     <use xlink:href="#spectrum-LinLibertineO-31" transform="translate(94.310345 31.442188) scale(0.7)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="spectrum-p07e69ba97d">
+   <rect x="41.191328" y="30.029665" width="175.885692" height="144.26947" />
+  </clipPath>
+  <clipPath id="spectrum-pf554f88ca4">
+   <rect x="258.753828" y="30.029665" width="175.885692" height="144.26947" />
+  </clipPath>
+ </defs>
+</svg>

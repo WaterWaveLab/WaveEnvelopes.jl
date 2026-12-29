@@ -1,0 +1,22 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+name = "WaveEnvelopes"
+uuid = "a0308b35-836b-4027-8b8a-1973adc92b87"
+authors = ["Dr. Denys Dutykh <contact@waterwavelab.org>"]
+version = "0.1.0"
+license = "AGPL-3.0-only"
+
+[deps]
+FFTW = "7a1cc6ca-52ef-59f5-83cd-3a7055c09341"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+WaterWaveBase = "afd7bf03-9ec5-4f70-bbf0-93a12d007ba5"
+WaveTimeSteppers = "e71bfc26-e85f-4b0d-938c-f5d036c101d7"
+
+[compat]
+FFTW = "1.10"
+LinearAlgebra = "1.10"
+Random = "1.10"
+WaterWaveBase = "0.1"
+WaveTimeSteppers = "0.1, 0.2, 0.3"
+julia = "1.10"

@@ -1,0 +1,131 @@
+// Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+#import "/WaterWaveDocs/manual.typ": *
+#pagebreak(weak:true)
+= Four worked tutorials <tutorials>
+
+Each tutorial below centres on one concrete physical and numerical choice. Start Julia in the WaveEnvelopes environment and run the five parts of any tutorial in order within a single fresh session. Only `WaveEnvelopes`, Julia’s standard `LinearAlgebra` module and `WaterWaveBase` are required. Dimensionless equations and `DaveyStewartson` store Fourier modes in standard FFT order (zero offset first), whereas unidirectional physical models, spatial flume models and the two-field crossing, current and resonance models store modes in increasing frequency or offset order (two-field models as two columns); always use #name("envelope") to reconstruct physical fields on the nodes.
+
+== Focusing, model choice and band cutoffs <tutorial-focusing>
+
+*Check the exact breather baseline.* Start with the focusing cubic Schrödinger equation of #cite(<Zakharov1968>, supplement:[pp. 192–193]) on the periodic interval $L = sqrt(2) pi$. For a uniform wave of unit amplitude perturbed at wavenumber $K = sqrt(2)$, linear stability theory (@band and #cite(<Benjamin1967a>, supplement:[p. 428])) predicts the exact maximum growth rate $g_s = 1$. The periodic breather of #cite(<Akhmediev1986>, supplement:[p. 1090, Eq. (11)]) evolves from a nearly uniform background at $t = -2$ to an exact peak modulus $1 + sqrt(2) approx 2.414214$ at $(x, t) = (0, 0)$.
+
+#example("tut_focusing-1")
+
+On 63 grid points at relative tolerance $10^(-10)$, the computed sideband growth rate matches unity to thirteen digits, the complex field at focus attains $2.414214$ with maximum nodal error $4.7 times 10^(-12)$, and both action and energy stay constant below $10^(-10)$.
+
+*Compare NLS, Dysthe and Zakharov in metres.* Take a physical 50 m carrier wave in a 2000 m periodic box at carrier steepness $kappa a = 0.10$, modulated by ten per cent sidebands at modes 36 and 44. Transferring the free waves across all four physical equations through #name("coefficients") keeps their initial bound-harmonic surfaces identical. Compare cubic Schrödinger (`Dysthe` with `order=3`, quadratic linear dispersion), fourth-order Hamiltonian #name("Dysthe") following #cite(<Gramstad2011>, supplement:[p. 417]) and #cite(<Trulsen2000>, supplement:[p. 2433]), super-compact #name("DyachenkoZakharov") of #cite(<Dyachenko2017>, supplement:[p. 669]), and reduced #name("Zakharov") following #cite(<Zakharov1968>, supplement:[p. 192]) and #cite(<Krasitskii1994>, supplement:[p. 11]) after forty carrier periods.
+
+#example("tut_focusing-2")
+
+#drawing("tut_focusing", width:100%, placement:none, caption:[Left: final surface elevations after forty carrier periods showing the phase lag of cubic Schrödinger against reduced Zakharov and fourth-order Hamiltonian Dysthe. Right: normalised finite-depth sideband growth rate crossing the critical depth threshold.]) <fig-tut_focusing>
+
+After forty periods, the cubic approximation deviates by $17.93$ per cent in root mean square from reduced Zakharov because it alters both linear dispersion and the nonlinear speed of the envelope peak (@ahead). Fourth-order Hamiltonian Dysthe cuts the elevation discrepancy to $0.81$ per cent, and super-compact Zakharov agrees to $0.0004$ per cent.
+
+*Trigger regime guards and a silent band cutoff.* Weakly nonlinear envelope equations fail in two distinct ways. Gross depth or steepness violations ($kappa d < 0.5$, or $kappa a > 0.35$ approaching the limiting steepness near $0.44$ found by #cite(<Williams1981>, supplement:[p. 140])) raise `RegimeValidityError` immediately under default `regime_check = :strict`. In contrast, truncating a weak high-wavenumber component ($0.04$ m at mode 100 carrying only $0.62$ per cent of free elevation variance) triggers no variance alarm when re-initialised on modes 1 to 79, yet the relative root mean square elevation error scales as the square root of the omitted variance fraction, giving $7.9$ per cent at $t = 0$ and $7.92$ per cent after twenty periods (@cut-band).
+
+#example("tut_focusing-3")
+
+*Raise the cutoff and check the surface round trip.* Extending the spectral cutoff to modes 1 through 120 captures the 20 m component cleanly. Recovering free modes from synthetic surface elevation $eta$ and velocity potential $psi$ via the inverted canonical transformation of #cite(<Craig2016a>, supplement:[Theorem 3.9]) reproduces the initial surface at $t = 0$ to below $10^(-10)$ per cent, conserves Hamiltonian energy to nine digits over twenty periods and cuts the twenty-period elevation error against the 160-mode reference to $0.0515$ per cent.
+
+#example("tut_focusing-4")
+
+*Cross the finite-depth threshold with a continuous diagnostic.* The exact finite-depth focusing–defocusing long-wave threshold lies in $(1.362782, 1.362783)$ (@deep-enough; rounded to $1.36$ by #cite(<Whitham1967>, supplement:[p. 410]) and reported by #cite(<Benjamin1967a>, supplement:[p. 429]), with the cubic finite-depth coefficient in #cite(<Hasimoto1972>, supplement:[p. 807, Eq. (4.7)])). Evaluating the continuum diagnostic #name("sideband_growth") at $K = 0.015 kappa$ ($0.6$ box spacings) across $kappa d in {1.0, 1.30, 1.45, 2.5, infinity}$ switches cleanly from zero below the threshold to positive growth above it, while oblique two-dimensional modulations remain unstable.
+
+#example("tut_focusing-5")
+
+*Checklist for unidirectional temporal envelopes.* Express all lengths in metres and times in seconds with zero mean elevation, verify that $kappa d$ and the bound-to-free elevation share respect the regime guards, reserve spectral headroom above the shortest energetic wave, monitor action, momentum and energy drift well below the target elevation error, and switch to #name("DaveyStewartson"), #name("CrossingSeas") or #name("ShoalingDysthe") whenever directional spreading, crossing swells or variable bathymetry enter the problem.
+
+#pagebreak(weak:true)
+== From an oblique disturbance to a downstream gauge <tutorial-flume>
+
+A flume can suppress an instability simply because it has no room for the growing disturbance. Begin in a basin and measure the growth of two oblique sidebands. Then ask how much of a wavemaker record survives a change of depth. Run the five parts in order in one Julia session. Time advances in the basin and fetch advances in the flume.
+
+*Turn the disturbance.* Use the gravity wave in @fig-oblique. At relative depth 1.2 the collinear pair has no exponential growth. Adding transverse offsets of $±0.06$ rad/m puts the pair inside the growing sector of #cite(<Davey1974>,supplement:[p. 108, Eqs. (3.7)–(3.9)]). The rate is given by @ds-growth.
+
+The two equal real neighbours excite both growing and decaying solutions. Denote their amplitudes by $a_+$ and $a_-$ and the carrier by $a_0$. Measure the modulus of $a_+ overline(a_0)+a_0 overline(a_-)$. After removal of the common drift the sum of the two linear sidebands in @ds-oblique has zero initial derivative. The matrix in the equation for the time derivative is $-i$ times the matrix in @ds-oblique. Its square is $g_s^2$ times the identity. Hence the gain is $cosh(g_s t)$. A logarithm of the gain would underestimate the rate.
+
+#example("tut_flume-1")
+
+The gain at 1000 s is 2.780044. The inferred rate agrees with the linear prediction within one part per million. Action and Hamiltonian change by less than one part in ten billion. Compare the two momenta by absolute changes because they start near zero.
+
+*Put three waves through one flume.* Prescribe @flume-input at the inlet of a flume 4 m deep. Use harmonics 7 through 13 for all three propagations. Restore the factor $exp(-i ω_0 t)$ to the narrow-band envelopes before comparing with the full time signal of @spatial-zakharov-sec. Divide the norm of each difference by the norm of the spatial Zakharov record. Measure each flux in @fetch-balances relative to its own inlet value.
+
+#example("tut_flume-2")
+
+For this group fourth order more than halves the difference at 30 m. The small changes of the conserved fluxes alone would not have revealed the discrepancy between records.
+
+*Find where the assumptions fail.* A rise of 0.9 m concentrated around the foot of a bar gives $abs(d')\/(κ d)>0.1$ there. In a separate basin example, the group speed approaches that of a long wave and the longitudinal coefficient in @ds-current nearly vanishes. Require the strict choice to identify both causes.
+
+#example("tut_flume-3")
+
+A near-resonant long wave needs its own dynamics. For the steep bed we can change the geometry while keeping the total rise.
+
+*Lengthen the slope.* Move its centre to 80 m and increase the length scale from 0.5 to 40 m. The depth stays above 3.1 m and @fetch-root gives $κ gt.eq.slant ω_0^2\/g$. Since $abs(d') lt.eq.slant 0.45\/40$, the slope ratio is below 0.05 everywhere. Predict the amplitude of one wave from @fetch-green. For the modulated group compare both choices of level in @fetch-level at the downstream gauge.
+
+#example("tut_flume-4")
+
+#drawing("tut_flume",width:100%,placement:none,caption:[The left panel follows the beat of the carrier with the oblique pair. The line is the linear prediction and the circles come from direct evolution. The right panel subtracts the Bernoulli surface from the Zeng surface for the same modulated group at 160 m.]) <fig-tut_flume>
+
+The single-wave amplitude increases by about 0.61 per cent. For the group the largest difference in @fig-tut_flume is 2.16 mm. A correction of this kind can even reverse the sign of the skewness change on a steep bar, as in @tab-fetch-bar.
+
+*Remove the slope.* At six depths put the computed wavenumber back into @fetch-root and divide the residual by the squared frequency. Then choose a flat bed 4 m deep. Advance both descriptions through 120 identical steps of 0.25 m and compare every final coefficient.
+
+#example("tut_flume-5")
+
+*Before moving to another flume.* First, specify the time window in seconds and gauge positions in metres. Second, choose a box and band that contain the intended neighbours and leave room for new frequencies. Third, check the local depth, slope and resonance margins along the path. Fourth, compare the conserved fluxes and repeat the propagation with shorter steps and a wider band. Finally, state which surface the gauge is meant to see and seek independent measurements before using a steep-bar prediction for extreme crests.
+
+#pagebreak(weak:true)
+== Crossing seas, shear and opposing currents <tutorial-ocean>
+
+*Separate two angles.* The argument of `CrossingSeas` is the full angle. On deep water the dispersion along the bisector vanishes at a half-angle of $35.264°$, while the coupling of #cite(<Gramstad2011a>, supplement:[p. 062102-8]) vanishes at $46.017°$. At a full angle of $60°$ seed the growing eigenvector of @ocean-quartic and measure its norm after twenty seconds. The predicted and observed rates both round to $0.002429161$ per second. A second difference of the intrinsic frequency checks the shear convention of @shear-curvature.
+
+#example("tut_ocean-1")
+
+*Carry the elevation envelope downstream.* Remove the carrier rotation from the gauge signal. A pure 1 cm wave enters as `coefficients(p, 0.01)`. The collinear model reads even a real function as an envelope and has no `signal=:real` option. Check the modulated inlet peak of 0.066 m. Its temporal offsets are in rad/s, while the crossing perturbation in the first calculation has a spatial offset in rad/m. Use `fetch=x` to recover the field at each station.
+
+For an opposing speed approaching 0.15 m/s, the root mean square amplitude grows by a factor of 1.540449 over 50 m. The action flux of @ocean-fetch-flux stays fixed to roundoff. Now replace the gauge record by a planar field in a lateral jet and compare the two choices in @lateral-jet.
+
+#example("tut_ocean-2")
+
+#drawing("tut_ocean", width:100%, placement:none, caption:[At left the sideband of wavenumber 0.1 rad/m stops growing under sufficiently negative vertical shear for amplitude 0.1 m. At right the Doppler jet preserves action. The shear-gradient term in the full equation first reduces the action and then restores part of it.]) <fig-tut_ocean>
+
+*Find the end of the branch.* At the prescribed frequency and gravity, the forward group stops at a current of $-0.25$ m/s. No choice of warning level can restore this branch. The other examples in @crossing-seas concern the relative depth and the combined steepness of both trains.
+
+#example("tut_ocean-3")
+
+*Return to a weaker current.* Advance through five successive reaches using absolute fetch and compare with a single passage. Fourth-order crossing waves require deep water. At finite depth choose the cubic interaction of @ocean-flow. The two actions, their sum, momentum and energy change by less than one part in a trillion in all three unforced comparisons.
+
+#example("tut_ocean-4")
+
+*Reach exact opposition.* The vector in @ocean-vector tends to $(1\/4,-3\/4)$ in the plane for the chosen units. On the common propagation line the measured growth falls from $0.004047248$ per second at cubic order to $0.003739181$ at fourth order.
+
+#example("tut_ocean-5")
+
+*Before using another record.* Choose the full angle and observation line. Separate the two bands and check their combined steepness. State the vertical sign and surface speed. Verify forward transport and the flux scaling at each station. Choose the order and jet approximation before comparing the resolved fields and their invariants.
+
+#pagebreak(weak:true)
+== Wind, viscosity and quadratic resonances <tutorial-resonances>
+
+*Measure a spectral shift.* At a carrier of 1 rad/m with gravity 1 m/s², change the wind from 0.7 to 6 m/s. The mean wavenumber shift over forty seconds changes from $-0.0019606$ to $0.0011685$ rad/m. Two short advances give independent estimates of the action and centred moment rates in @wind-budget. Viscosity favours longer waves in both cases. These observations do not establish a permanent shift.
+
+#example("tut_resonances-1")
+
+*Predict the first return.* A quartet with two nonzero differences recovers the gravity limit of @capillary-cubic. Next take fresh water with standard gravity. Two uniform harmonics of amplitudes $a$ and $a\/sqrt(40)$ start in phase at a fundamental wavelength of 2.42103 cm. The two turning points are nondegenerate and @wilton-exchange predicts an intensity period of 3.30554 s. Halfway through, the fundamental falls to $a^2\/4$ while the second reaches $2a^2\/5$. A vanishing initial second harmonic would give infinite return time.
+
+#example("tut_resonances-2")
+
+*Identify the singular response.* At the Wilton root the second harmonic is free. In a separate scaled example with unit gravity and wavenumber and depth 2 m, solve for the tension giving equal group and long-wave speeds. The slope $h=2"sech"^2(2)$ in this calculation equals $2r$ in @capillary-root. The positive root gives $σ\/ρ≈0.8963354$ m³/s². The two failures of the scalar equation correspond to different denominators in @capillary-poles.
+
+#example("tut_resonances-3")
+
+*Keep a second field.* At 1 cm depth the weight of the second harmonic in @wilton-motion is 1.975829. For matched speeds use @long-short-pair. The Stokes flux adds $k J\/2$ to the drive in @long-short-drive. Including this transport gives a short-wave peak of 7.7735 mm. Compare both travelling fields with @long-short-pulse after ten seconds and follow their four invariants.
+
+#example("tut_resonances-4")
+
+#drawing("tut_resonances", width:100%, placement:none, caption:[At left the mean wavenumber falls in slow wind and rises in fast wind over forty seconds. At right the short modulus peaks at 7.77 mm over the long depression after ten seconds. The two profiles share a millimetre scale over the central 160 m about the moving peak.]) <fig-tut_resonances>
+
+*Stop the group.* The stationary pair has positive mismatch 0.012273 m/s. At exact matching the travelling pair moves at $-0.009197$ m/s relative to the group. Both fields in each calculation agree with the analytic profiles to within two parts per billion in relative norm.
+
+#example("tut_resonances-5")
+
+*Before using another spectrum.* Set the fluid properties and gravity in consistent units. Compare wind with each phase speed. Distinguish the loss of action from a shift of the mean. Evaluate both detunings before choosing the second field. Check the frame and pulse velocity together, then compare both profiles as well as the invariants.

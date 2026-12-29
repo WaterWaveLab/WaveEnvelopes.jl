@@ -1,0 +1,12 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+cff-version: 1.2.0
+message: "Please cite WaveEnvelopes.jl when you use it in research."
+type: software
+title: WaveEnvelopes.jl
+version: "0.1.0"
+authors:
+  - given-names: Denys
+    family-names: Dutykh
+    email: contact@waterwavelab.org
+url: https://waterwavelab.org/
+license: AGPL-3.0-only
