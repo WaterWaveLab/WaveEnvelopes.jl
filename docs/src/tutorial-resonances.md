@@ -13,6 +13,8 @@ The damping in [Segur2005](@cite), pp. 231–233, Eqs. (2.1)–(2.11b), weakens 
 
 [tut_resonances-1](@example)
 
+[The same three spectral lines face two winds. At 0.7 m/s the shorter waves decay faster. At 6 m/s they grow faster. The rates at right give wind input minus viscous loss for each amplitude.](@drawing:tut_wind)
+
 With wind at 0.7 m/s the mean wavenumber drops by about 0.00196 rad/m. At 6 m/s wind input reverses the net shift. The viscous part still favours the longer waves. The change measured at 40 s gives no evidence by itself that either shift is permanent.
 
 ## Act 2. Predict how much of the fundamental will return
@@ -22,6 +24,8 @@ First set tension to zero in [`CapillaryGravityNLS`](@ref). Use a quartet with t
 Now switch to fresh water. The call [`wilton_wavenumber`](@ref) locates the carrier for which the second harmonic is free. At that carrier start the two waves in phase at ``a`` and ``a/\sqrt{40}``. The reduction of [McGoldrick1970](@cite), pp. 195–198, in [wilton-ripples](@manual) predicts a minimum fundamental intensity of ``a^2/4`` when the second reaches ``2a^2/5``. The elliptic parameter is 5/8. Compute the complete integral by averaging its periodic integrand, then advance each half-cycle in 256 steps.
 
 [tut_resonances-2](@example)
+
+[The mean wavenumber shifts in opposite directions over 40 s. The separate Wilton calculation follows one intensity cycle in a frame moving at the linear phase speed. The bars show the fundamental intensity and twice the second harmonic intensity. Both return to their initial heights while the crests shift.](@animation:tut_exchange)
 
 The wavelength is 2.42103 cm and one intensity cycle takes 3.30554 seconds. This periodic exchange requires nondegenerate turning points. Starting with zero second harmonic gives an infinite return time. Even with a finite period the return of intensity need not restore the original complex phases. The Manley–Rowe sum, momentum and Hamiltonian stay fixed within the stated tolerance.
 

@@ -5,6 +5,7 @@ PYTHON ?= python3
 export JULIA_LOAD_PATH := @:@stdlib
 export OMP_NUM_THREADS = 1
 export OPENBLAS_NUM_THREADS = 1
+export MKL_NUM_THREADS = 1
 export JULIA_NUM_THREADS = 1
 export RAYON_NUM_THREADS = 1
 PAGES = index models tutorial-focusing tutorial-flume tutorial-ocean tutorial-resonances growth focus sea balance spectrum repeat water derivation bottom groups choice planar fetch ocean resonances problems reference
@@ -20,7 +21,7 @@ tutorials:
 measure: modulation balances spectra methods depth surface bottom sidebands group choice encounter projection figures
 methods:
 	$(JULIA) --startup-file=no --project=. docs/measure.jl
-modulation:
+modulation docs/data/field.csv:
 	$(JULIA) --startup-file=no --project=. docs/modulation.jl
 surface:
 	$(JULIA) --startup-file=no --project=. docs/surface.jl
@@ -44,5 +45,6 @@ spectra:
 	for sign in -1 1; do for seed in 1 2; do \
 		$(JULIA) --startup-file=no --project=. docs/spectrum.jl $$sign $$seed || exit 1; \
 	done; done
-figures:
+figures: docs/data/field.csv
 	$(PYTHON) -B docs/plots/draw.py
+	$(JULIA) --startup-file=no --project=. docs/plots/tutorials.jl $(PYTHON)

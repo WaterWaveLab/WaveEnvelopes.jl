@@ -13,6 +13,8 @@ Two equal real neighbours excite both the growing and the decaying solutions. Me
 
 [tut_flume-1](@example)
 
+[The stripes show departures of the envelope modulus from 0.1 m across the basin. On the same colour scale the oblique disturbance grows from 2 to about 5.56 micrometres.](@drawing:tut_oblique)
+
 The gain at 1000 s is 2.780044. The rate inferred from it agrees with the prediction within one part per million. The action and Hamiltonian change by less than one part in ten billion. The two components of momentum start near zero, so compare absolute changes as in [ds-energy](@manual).
 
 ## Act 2. Put three waves through one flume
@@ -45,7 +47,9 @@ A group is needed to distinguish the level of [Zeng2012](@cite), p. 633, Eq. (16
 
 [tut_flume-4](@example)
 
-[The left panel shows the beat of the carrier and the oblique pair. The line is the linear prediction and the circles come from direct evolution. The right panel subtracts the Bernoulli surface from the Zeng surface of the same group after 160 m.](@drawing:tut_flume)
+[Compare the views at 0 and 1.6 s to follow a crest moving through the slower group. Halfway through the 40 s record the group is over the slope. The solid curve gives the Bernoulli surface and the dotted curve the envelope modulus.](@animation:tut_shoaling)
+
+[In the basin, the circles show the evolving beat of the carrier and the oblique pair against the linear prediction. In the separate flume experiment, the right panel subtracts the Bernoulli surface from the Zeng surface at 160 m.](@drawing:tut_flume)
 
 Download the [beat gains](@data:tut_flume_growth) and [two gauge records](@data:tut_flume_level). The single-wave amplitude increases by about 0.61 per cent. For the modulated wave the two levels differ by up to 2.16 mm. The effect on skewness can change sign over the steep bar examined in [shoaling-limits](@manual).
 

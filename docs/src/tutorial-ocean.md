@@ -13,6 +13,8 @@ At a full angle of 60° seed the most unstable eigenvector of the cubic system i
 
 [tut_ocean-1](@example)
 
+[The plan view shows the two carriers of amplitudes 12 and 8 cm before adding the disturbance. Their full angle of 60° corresponds to 30° on the right. As the angle increases, dispersion changes sign before coupling does.](@drawing:tut_crossing)
+
 The predicted and observed rates for the two trains are both 0.002429161 per second to the printed precision. With height positive upwards and zero surface current, positive shear produces an opposing velocity below the surface. The negative shear of −1.2 per second removes growth of this particular sideband.
 
 ## Act 2. Carry a record to the next gauge
@@ -39,6 +41,8 @@ The root mean square amplitude increases by a factor of 1.540449 in 50 m while t
 On deep water blocking occurs at ``U=-g/(4\omega)``, here −0.25 m/s. The linear current reaches that value at 50 m. The forward carrier ceases to exist, so even `regime_check=:off` stops there. The two further examples cross the default limits on relative depth and combined steepness. Each train alone has steepness 0.2, yet their sum can reach 0.4. See [current-fetch](@manual) and [crossing-seas](@manual).
 
 [tut_ocean-3](@example)
+
+[The markers follow the gauge downstream. Only the bounded current carries the record shown at right, from 20 to 50 s of gauge time. For the linear current the square at 50 m marks the limiting speed of zero.](@animation:tut_blocking)
 
 ## Act 4. Recover a forward solution in successive reaches
 

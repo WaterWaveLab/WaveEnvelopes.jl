@@ -11,13 +11,19 @@ Start with the focusing cubic Schrödinger equation of [Zakharov1968](@cite), pp
 
 [tut_focusing-1](@example)
 
+What would a single focusing event look like? In the time units of this equation the rational solution of [Peregrine1983](@cite), p. 27, Eq. (6.7) reads ``\psi(x,t)=e^{it}(1-4(1+2it)/(1+4x^2+4t^2))``. At time −2 sample it on 2047 points between −48 and 48. Repeat this interval periodically so that the distant tails meet. Up to time 2 the maximum complex error against the solution on the line stays below ``10^{-6}`` on the displayed grid.
+
+[The periodic breather focuses at equally spaced positions. The Peregrine pulse reaches three times the background at a single point. Both maps use the same scale for the modulus.](@drawing:tut_breathers)
+
 ## Compare NLS, Dysthe, and Zakharov in metres
 
 Now take a physical 50 m carrier wave in a 2000 m periodic box at carrier steepness `κa = 0.10`, modulated by ten per cent sidebands at modes 36 and 44. Starting all four physical equations from identical free waves via [`coefficients`](@ref) keeps their initial bound-harmonic surfaces identical. After forty carrier periods, compare cubic NLS (`Dysthe` with `order=3`, quadratic linear dispersion), fourth-order Hamiltonian [`Dysthe`](@ref) ([Gramstad2011](@cite), p. 417; [Trulsen2000](@cite), p. 2433), super-compact [`DyachenkoZakharov`](@ref) ([Dyachenko2017](@cite), p. 669), and reduced [`Zakharov`](@ref) ([Zakharov1968](@cite), p. 192; [Krasitskii1994](@cite), p. 11).
 
 [tut_focusing-2](@example)
 
-[Left, final elevations after forty periods showing the phase slip of cubic NLS against Zakharov and Hamiltonian Dysthe; right, finite-depth normalised sideband growth rate crossing the critical depth threshold.](@drawing:tut_focusing)
+[The isolated pulse at left reaches its peak at time zero. Compare the separate wave group at right initially and after twenty and forty carrier periods. The Dysthe squares follow the Zakharov crests as cubic NLS slips out of phase.](@animation:tut_focus_motion)
+
+[The final elevations show the phase error after forty periods. The depth sweep at right holds the sideband offset at 1.5 per cent of the carrier wavenumber and the steepness at 0.08. The dotted vertical line marks the long-wave threshold.](@drawing:tut_focusing)
 
 The cubic approximation drifts by nearly eighteen per cent in root mean square from reduced Zakharov because it changes both linear dispersion and the nonlinear speed of the envelope peak ([ahead](@manual)), whereas fourth-order Hamiltonian Dysthe stays below one per cent and super-compact Zakharov agrees with full Zakharov to four decimal places.
 
@@ -32,6 +38,8 @@ Weakly nonlinear envelope models break down in two distinct ways. First, gross v
 Raising the upper cutoff to mode 120 captures the 20 m component cleanly. Recovering the free modes from synthetic surface elevation `η` and surface velocity potential `ψ` via the inverted Burgers normal-form flow of [Craig2016a](@cite), Theorem 3.9, reproduces the initial surface at `t = 0` to below `10⁻¹⁰` per cent, conserves Hamiltonian energy to better than nine digits over twenty periods, and cuts the twenty-period elevation error against the 160-mode reference to `0.0515` per cent.
 
 [tut_focusing-4](@example)
+
+[The first 200 m of the initial surface conceal a 20 m ripple. Subtracting the input reveals ten oscillations in the error with 79 modes. Raising the cutoff to 120 removes them at this scale.](@drawing:tut_cutoff)
 
 ## Cross the finite-depth threshold with a continuous diagnostic
 

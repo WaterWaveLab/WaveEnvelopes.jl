@@ -3,21 +3,29 @@
 #pagebreak(weak:true)
 = Four worked tutorials <tutorials>
 
-Each tutorial below centres on one concrete physical and numerical choice. Start Julia in the WaveEnvelopes environment and run the five parts of any tutorial in order within a single fresh session. Only `WaveEnvelopes`, Julia’s standard `LinearAlgebra` module and `WaterWaveBase` are required. Dimensionless equations and `DaveyStewartson` store Fourier modes in standard FFT order (zero offset first), whereas unidirectional physical models, spatial flume models and the two-field crossing, current and resonance models store modes in increasing frequency or offset order (two-field models as two columns); always use #name("envelope") to reconstruct physical fields on the nodes.
+What would a gauge record when a wave group focuses, crosses a slope, meets a current or exchanges energy with a second harmonic? The figures below follow these changes at selected instants or stations. The online tutorials show the motion between them.
+
+Run the five parts of each tutorial in order in a fresh Julia session with `WaveEnvelopes`, `LinearAlgebra` and `WaterWaveBase`. The ordering of Fourier modes depends on the model. Use #name("envelope") to recover the envelope on the grid and #name("surface_elevation") to reconstruct the water surface.
 
 == Focusing, model choice and band cutoffs <tutorial-focusing>
 
-*Check the exact breather baseline.* Start with the focusing cubic Schrödinger equation of #cite(<Zakharov1968>, supplement:[pp. 192–193]) on the periodic interval $L = sqrt(2) pi$. For a uniform wave of unit amplitude perturbed at wavenumber $K = sqrt(2)$, linear stability theory (@band and #cite(<Benjamin1967a>, supplement:[p. 428])) predicts the exact maximum growth rate $g_s = 1$. The periodic breather of #cite(<Akhmediev1986>, supplement:[p. 1090, Eq. (11)]) evolves from a nearly uniform background at $t = -2$ to an exact peak modulus $1 + sqrt(2) approx 2.414214$ at $(x, t) = (0, 0)$.
+*Check the exact breather baseline.* Start with the focusing cubic Schrödinger equation of #cite(<Zakharov1968>, supplement:[pp. 192–193]) on the periodic interval $L = sqrt(2) pi$. For a uniform wave of unit amplitude perturbed at wavenumber $K = sqrt(2)$, linear stability theory (@band and #cite(<Benjamin1967a>, supplement:[p. 428])) predicts the exact maximum growth rate $g_s = 1$. The periodic breather of #cite(<Akhmediev1986>, supplement:[p. 1090, equation (11)]) evolves from a nearly uniform background at $t = -2$ to an exact peak modulus $1 + sqrt(2) approx 2.414214$ at $(x, t) = (0, 0)$.
 
 #example("tut_focusing-1")
 
-On 63 grid points at relative tolerance $10^(-10)$, the computed sideband growth rate matches unity to thirteen digits, the complex field at focus attains $2.414214$ with maximum nodal error $4.7 times 10^(-12)$, and both action and energy stay constant below $10^(-10)$.
+For the periodic wave on 63 points, the sideband growth rate matches unity to thirteen digits. At relative tolerance $10^(-10)$ the peak reaches $2.414214$ with maximum nodal error $4.7 times 10^(-12)$. The changes in action and energy stay below $10^(-10)$.
+
+What would a single focusing event look like? In the time units of this equation the rational solution of #cite(<Peregrine1983>, supplement:[p. 27, equation (6.7)]) reads $ψ(x,t)=e^(i t)(1-(4(1+2i t))/(1+4x^2+4t^2))$. At time −2 sample it on 2047 points between −48 and 48. Repeat this interval periodically so that the distant tails meet. Up to time 2 the maximum complex error against the solution on the line stays below $10^(-6)$ on the displayed grid.
+
+#drawing("tut_breathers", placement:none, width:98%, caption:[The periodic breather focuses at equally spaced positions. The Peregrine pulse reaches three times the background at a single point. Both maps use the same scale for the modulus.]) <fig-tut_breathers>
 
 *Compare NLS, Dysthe and Zakharov in metres.* Take a physical 50 m carrier wave in a 2000 m periodic box at carrier steepness $kappa a = 0.10$, modulated by ten per cent sidebands at modes 36 and 44. Transferring the free waves across all four physical equations through #name("coefficients") keeps their initial bound-harmonic surfaces identical. Compare cubic Schrödinger (`Dysthe` with `order=3`, quadratic linear dispersion), fourth-order Hamiltonian #name("Dysthe") following #cite(<Gramstad2011>, supplement:[p. 417]) and #cite(<Trulsen2000>, supplement:[p. 2433]), super-compact #name("DyachenkoZakharov") of #cite(<Dyachenko2017>, supplement:[p. 669]), and reduced #name("Zakharov") following #cite(<Zakharov1968>, supplement:[p. 192]) and #cite(<Krasitskii1994>, supplement:[p. 11]) after forty carrier periods.
 
 #example("tut_focusing-2")
 
-#drawing("tut_focusing", width:100%, placement:none, caption:[Left: final surface elevations after forty carrier periods showing the phase lag of cubic Schrödinger against reduced Zakharov and fourth-order Hamiltonian Dysthe. Right: normalised finite-depth sideband growth rate crossing the critical depth threshold.]) <fig-tut_focusing>
+#animation("tut_focus_motion", placement:none, width:98%, caption:[The isolated pulse at left reaches its peak at time zero. Compare the separate wave group at right initially and after twenty and forty carrier periods. The Dysthe squares follow the Zakharov crests as cubic NLS slips out of phase. (Animated on the online tutorial page.)]) <fig-tut_focus_motion>
+
+#drawing("tut_focusing", width:100%, placement:none, caption:[The final elevations show the phase error after forty periods. The depth sweep at right holds the sideband offset at 1.5 per cent of the carrier wavenumber and the steepness at 0.08. The dotted vertical line marks the long-wave threshold.]) <fig-tut_focusing>
 
 After forty periods, the cubic approximation deviates by $17.93$ per cent in root mean square from reduced Zakharov because it alters both linear dispersion and the nonlinear speed of the envelope peak (@ahead). Fourth-order Hamiltonian Dysthe cuts the elevation discrepancy to $0.81$ per cent, and super-compact Zakharov agrees to $0.0004$ per cent.
 
@@ -29,7 +37,9 @@ After forty periods, the cubic approximation deviates by $17.93$ per cent in roo
 
 #example("tut_focusing-4")
 
-*Cross the finite-depth threshold with a continuous diagnostic.* The exact finite-depth focusing–defocusing long-wave threshold lies in $(1.362782, 1.362783)$ (@deep-enough; rounded to $1.36$ by #cite(<Whitham1967>, supplement:[p. 410]) and reported by #cite(<Benjamin1967a>, supplement:[p. 429]), with the cubic finite-depth coefficient in #cite(<Hasimoto1972>, supplement:[p. 807, Eq. (4.7)])). Evaluating the continuum diagnostic #name("sideband_growth") at $K = 0.015 kappa$ ($0.6$ box spacings) across $kappa d in {1.0, 1.30, 1.45, 2.5, infinity}$ switches cleanly from zero below the threshold to positive growth above it, while oblique two-dimensional modulations remain unstable.
+#drawing("tut_cutoff", placement:none, width:98%, caption:[The first 200 m of the initial surface conceal a 20 m ripple. Subtracting the input reveals ten oscillations in the error with 79 modes. Raising the cutoff to 120 removes them at this scale.]) <fig-tut_cutoff>
+
+*Cross the finite-depth threshold with a continuous diagnostic.* The exact finite-depth focusing–defocusing long-wave threshold lies in $(1.362782, 1.362783)$ (@deep-enough; rounded to $1.36$ by #cite(<Whitham1967>, supplement:[p. 410]) and reported by #cite(<Benjamin1967a>, supplement:[p. 429]), with the cubic finite-depth coefficient in #cite(<Hasimoto1972>, supplement:[p. 807, equation (4.7)])). Evaluating the continuum diagnostic #name("sideband_growth") at $K = 0.015 kappa$ ($0.6$ box spacings) across $kappa d in {1.0, 1.30, 1.45, 2.5, infinity}$ switches cleanly from zero below the threshold to positive growth above it, while oblique two-dimensional modulations remain unstable.
 
 #example("tut_focusing-5")
 
@@ -40,11 +50,13 @@ After forty periods, the cubic approximation deviates by $17.93$ per cent in roo
 
 A flume can suppress an instability simply because it has no room for the growing disturbance. Begin in a basin and measure the growth of two oblique sidebands. Then ask how much of a wavemaker record survives a change of depth. Run the five parts in order in one Julia session. Time advances in the basin and fetch advances in the flume.
 
-*Turn the disturbance.* Use the gravity wave in @fig-oblique. At relative depth 1.2 the collinear pair has no exponential growth. Adding transverse offsets of $±0.06$ rad/m puts the pair inside the growing sector of #cite(<Davey1974>,supplement:[p. 108, Eqs. (3.7)–(3.9)]). The rate is given by @ds-growth.
+*Turn the disturbance.* Use the gravity wave in @fig-oblique. At relative depth 1.2 the collinear pair has no exponential growth. Adding transverse offsets of $±0.06$ rad/m puts the pair inside the growing sector of #cite(<Davey1974>,supplement:[p. 108, equations (3.7)–(3.9)]). The rate is given by @ds-growth.
 
 The two equal real neighbours excite both growing and decaying solutions. Denote their amplitudes by $a_+$ and $a_-$ and the carrier by $a_0$. Measure the modulus of $a_+ overline(a_0)+a_0 overline(a_-)$. After removal of the common drift the sum of the two linear sidebands in @ds-oblique has zero initial derivative. The matrix in the equation for the time derivative is $-i$ times the matrix in @ds-oblique. Its square is $g_s^2$ times the identity. Hence the gain is $cosh(g_s t)$. A logarithm of the gain would underestimate the rate.
 
 #example("tut_flume-1")
+
+#drawing("tut_oblique", placement:none, width:98%, caption:[The stripes show departures of the envelope modulus from 0.1 m across the basin. On the same colour scale the oblique disturbance grows from 2 to about 5.56 micrometres.]) <fig-tut_oblique>
 
 The gain at 1000 s is 2.780044. The inferred rate agrees with the linear prediction within one part per million. Action and Hamiltonian change by less than one part in ten billion. Compare the two momenta by absolute changes because they start near zero.
 
@@ -64,7 +76,9 @@ A near-resonant long wave needs its own dynamics. For the steep bed we can chang
 
 #example("tut_flume-4")
 
-#drawing("tut_flume",width:100%,placement:none,caption:[The left panel follows the beat of the carrier with the oblique pair. The line is the linear prediction and the circles come from direct evolution. The right panel subtracts the Bernoulli surface from the Zeng surface for the same modulated group at 160 m.]) <fig-tut_flume>
+#animation("tut_shoaling", placement:none, width:98%, caption:[Compare the views at 0 and 1.6 s to follow a crest moving through the slower group. Halfway through the 40 s record the group is over the slope. The solid curve gives the Bernoulli surface and the dotted curve the envelope modulus. (Animated on the online tutorial page.)]) <fig-tut_shoaling>
+
+#drawing("tut_flume",width:100%,placement:none,caption:[In the basin, the circles show the evolving beat of the carrier and the oblique pair against the linear prediction. In the separate flume experiment, the right panel subtracts the Bernoulli surface from the Zeng surface at 160 m.]) <fig-tut_flume>
 
 The single-wave amplitude increases by about 0.61 per cent. For the group the largest difference in @fig-tut_flume is 2.16 mm. A correction of this kind can even reverse the sign of the skewness change on a steep bar, as in @tab-fetch-bar.
 
@@ -81,6 +95,8 @@ The single-wave amplitude increases by about 0.61 per cent. For the group the la
 
 #example("tut_ocean-1")
 
+#drawing("tut_crossing", placement:none, width:98%, caption:[The plan view shows the two carriers of amplitudes 12 and 8 cm before adding the disturbance. Their full angle of 60° corresponds to 30° on the right. As the angle increases, dispersion changes sign before coupling does.]) <fig-tut_crossing>
+
 *Carry the elevation envelope downstream.* Remove the carrier rotation from the gauge signal. A pure 1 cm wave enters as `coefficients(p, 0.01)`. The collinear model reads even a real function as an envelope and has no `signal=:real` option. Check the modulated inlet peak of 0.066 m. Its temporal offsets are in rad/s, while the crossing perturbation in the first calculation has a spatial offset in rad/m. Use `fetch=x` to recover the field at each station.
 
 For an opposing speed approaching 0.15 m/s, the root mean square amplitude grows by a factor of 1.540449 over 50 m. The action flux of @ocean-fetch-flux stays fixed to roundoff. Now replace the gauge record by a planar field in a lateral jet and compare the two choices in @lateral-jet.
@@ -92,6 +108,8 @@ For an opposing speed approaching 0.15 m/s, the root mean square amplitude grows
 *Find the end of the branch.* At the prescribed frequency and gravity, the forward group stops at a current of $-0.25$ m/s. No choice of warning level can restore this branch. The other examples in @crossing-seas concern the relative depth and the combined steepness of both trains.
 
 #example("tut_ocean-3")
+
+#animation("tut_blocking", placement:none, width:98%, caption:[The markers follow the gauge downstream. Only the bounded current carries the record shown at right, from 20 to 50 s of gauge time. For the linear current the square at 50 m marks the limiting speed of zero. (Animated on the online tutorial page.)]) <fig-tut_blocking>
 
 *Return to a weaker current.* Advance through five successive reaches using absolute fetch and compare with a single passage. Fourth-order crossing waves require deep water. At finite depth choose the cubic interaction of @ocean-flow. The two actions, their sum, momentum and energy change by less than one part in a trillion in all three unforced comparisons.
 
@@ -110,9 +128,13 @@ For an opposing speed approaching 0.15 m/s, the root mean square amplitude grows
 
 #example("tut_resonances-1")
 
+#drawing("tut_wind", placement:none, width:98%, caption:[The same three spectral lines face two winds. At 0.7 m/s the shorter waves decay faster. At 6 m/s they grow faster. The rates at right give wind input minus viscous loss for each amplitude.]) <fig-tut_wind>
+
 *Predict the first return.* A quartet with two nonzero differences recovers the gravity limit of @capillary-cubic. Next take fresh water with standard gravity. Two uniform harmonics of amplitudes $a$ and $a\/sqrt(40)$ start in phase at a fundamental wavelength of 2.42103 cm. The two turning points are nondegenerate and @wilton-exchange predicts an intensity period of 3.30554 s. Halfway through, the fundamental falls to $a^2\/4$ while the second reaches $2a^2\/5$. A vanishing initial second harmonic would give infinite return time.
 
 #example("tut_resonances-2")
+
+#animation("tut_exchange", placement:none, width:98%, caption:[The mean wavenumber shifts in opposite directions over 40 s. The separate Wilton calculation follows one intensity cycle in a frame moving at the linear phase speed. The bars show the fundamental intensity and twice the second harmonic intensity. Both return to their initial heights while the crests shift. (Animated on the online tutorial page.)]) <fig-tut_exchange>
 
 *Identify the singular response.* At the Wilton root the second harmonic is free. In a separate scaled example with unit gravity and wavenumber and depth 2 m, solve for the tension giving equal group and long-wave speeds. The slope $h=2"sech"^2(2)$ in this calculation equals $2r$ in @capillary-root. The positive root gives $σ\/ρ≈0.8963354$ m³/s². The two failures of the scalar equation correspond to different denominators in @capillary-poles.
 
