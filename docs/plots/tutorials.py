@@ -147,8 +147,8 @@ def stamp(ax, label, title=''):
                            edgecolor=hs.MIST, linewidth=.65))
 
 
-def movie(key, title, description, count, picks, widths, draw, *, periodic=False):
-    """Use one drawing function for the GIF and the three rows of the print view."""
+def movie(key, title, description, count, picks, widths, draw, *, periodic=False, keep_paper=False):
+    """Use one drawing function for the GIF and the rows of the print view."""
     # The reader places its play button over the top right of either image.
     # Leave this corner empty even on a narrow phone screen.
     def heading(fig, axes):
@@ -189,7 +189,8 @@ def movie(key, title, description, count, picks, widths, draw, *, periodic=False
         frames.append(fig_to_rgb(fig))
     plt.close(fig)
     path = save_gif(frames, docs / 'figures' / (key + '.gif'), fps=16,
-                    end_hold_ms=0 if periodic else 500, max_colors=64, dither=False)
+                    end_hold_ms=0 if periodic else 500, max_colors=64, dither=False,
+                    preserve_background=keep_paper)
     if path.stat().st_size >= 650_000:
         raise ValueError(f'{key} exceeds 650 kB. Check that gifsicle is on the search path.')
     print(key, count, 'frames,', path.stat().st_size, 'bytes, no overlaps')
@@ -308,6 +309,103 @@ def exchange_movie():
           'the second harmonic and returns.', len(wind_t), (0, 20, 40), (1.05, 1.47, .53), draw)
 
 
+def mmt_balance():
+    fig, (fill, trial) = plt.subplots(1, 2, figsize=(hs.WIDTH, 3.08))
+    t, gain, loss, outer = data('mmt_fill').T
+    for i, y, label in [(0, gain, 'Input'), (1, loss, 'Total'), (2, 500*outer, 'Outer × 500')]:
+        # Divide the cumulative trapezoidal integral by the elapsed time.
+        mean = np.cumsum((y[1:] + y[:-1])*np.diff(t)/2) / (t[1:] - t[0])
+        fill.plot(t, 1000*y, color=hs.SERIES[i], lw=.68, alpha=.34)
+        line(fill, t[1:], 1000*mean, i, label, lw=1.5)
+    fill.set(xlabel='Time  $t$', ylabel='Action rate  ($10^{-3}$)', xlim=(0, 40),
+             ylim=(0, 41), xticks=[0, 10, 20, 30, 40], yticks=[0, 10, 20, 30, 40])
+    h, ratio, outer, se = data('mmt_steps').T
+    x = np.arange(len(h))
+    trial.axhline(1, color=hs.SLATE, lw=.65)
+    curve(trial, 1, x-.085, ratio, 'Total / input')
+    trial.errorbar(x+.085, outer/outer[-1], yerr=se/outer[-1], **hs.series(2),
+                   label='Outer / fine', capsize=2.6, lw=1.45, elinewidth=.9)
+    upper = max(1.15, 1.04 * max(ratio.max(), (outer + se).max() / outer[-1]))
+    trial.set(xticks=x, xticklabels=['4', '2', '1', '1/2', '1/4'],
+              xlim=(-.28, 4.28), ylim=(.36, upper), yticks=[.4, .6, .8, 1],
+              xlabel='Time step  $h$', ylabel='Ratio of late means')
+    for ax, columns in [(fill, 3), (trial, 2)]:
+        ax.legend(loc='lower center', bbox_to_anchor=(.5, 1), ncol=columns,
+                  handlelength=1.3, columnspacing=.85, fontsize=8.7, handletextpad=.4)
+    drawing(fig, 'tut_mmt_balance',
+            'Pale curves give instantaneous rates and bold curves their cumulative means. '
+            'Outer loss is enlarged 500 times at left. At right total loss nearly matches '
+            'input even when the coarse step misses about half the outer loss.')
+
+
+def mmt_box(ax, top):
+    ax.set(xlim=(0, 2*np.pi), ylim=(0, top), xlabel='Position  $x$',
+           ylabel='Modulus  $|ψ|$', xticks=[0, np.pi, 2*np.pi],
+           xticklabels=['0', '$π$', '$2π$'])
+
+
+def mmt_bands(ax, ticks, bottom):
+    ax.set(xscale='log', yscale='log', xlim=(.92, 16), ylim=(bottom, 1),
+           xlabel='Wavenumber  $|k|$', ylabel='Action per mode')
+    ax.set_xticks([1, 2, 3, 5, 8, 15], ['1', '2', '3', '5', '8', '15'])
+    ax.set_yticks([10.**v for v in ticks], [f'$10^{{{v}}}$' for v in ticks])
+    ax.minorticks_off()
+    hs.grid(ax)
+    ax.axvspan(1.5, 3.5, color=hs.OCHRE, alpha=.17, lw=0)
+    ax.axvspan(12.5, 15.5, color=hs.PLUM, alpha=.18, lw=0)
+
+
+def mmt_signs():
+    fig, (field, spectrum) = plt.subplots(1, 2, figsize=(hs.WIDTH, 3.10))
+    x, plus, minus = data('mmt_event').T
+    k, mean_plus, mean_minus = data('mmt_spectra').T
+    field.set_title('At the largest focusing peak')
+    mmt_box(field, 1.09*max(plus.max(), minus.max()))
+    field.fill_between(x, minus, color=hs.WINE, alpha=.10, lw=0)
+    line(field, x, plus, 0, 'Defocusing  $λ = +1$')
+    line(field, x, minus, 1, 'Focusing  $λ = -1$')
+    field.plot(x[minus.argmax()], minus.max(), **hs.series(1), ms=4)
+    spectrum.set_title('Mean from time 20 to 60')
+    # Random draws vary across Julia releases. Leave room for the weakest mode.
+    bottom = min(3e-6, min(mean_plus.min(), mean_minus.min()) / 2)
+    mmt_bands(spectrum, range(int(np.ceil(np.log10(bottom))), 1), bottom)
+    curve(spectrum, 0, k, mean_plus, None)
+    curve(spectrum, 1, k, mean_minus, None)
+    legend(fig, [field], loc='outside upper center')
+    drawing(fig, 'tut_mmt_focus_defocus',
+            'The same noise produces a sharper peak and more short-wave action for the '
+            'focusing sign in this pair. Ochre marks the driven modes, purple the short-wave sink.')
+
+
+def mmt_movie():
+    t = data('mmt_times')
+    x, *field = data('mmt_wave').T
+    k, *modes = data('mmt_modes').T
+    instant, mean = np.split(np.asarray(modes), 2)
+    assert len(t) == len(field) == len(instant) == 41
+    assert np.all(instant[0] == 0) and np.all(mean[0] == 0)
+    assert min(instant[1:].min(), mean[1:].min()) > 1e-19
+
+    def draw(axes, j):
+        sea, spectrum = axes
+        stamp(sea, f't = {t[j]:.2f}', 'Envelope')
+        mmt_box(sea, 1.65)
+        sea.fill_between(x, field[j], color=hs.WINE, alpha=.13, lw=0)
+        sea.plot(x, field[j], color=hs.WINE, lw=1.55)
+        spectrum.set_title('Transfer to short waves', loc='left', pad=6, fontsize=10)
+        mmt_bands(spectrum, [-18, -12, -6, 0], 1e-19)
+        # Zero has no logarithm. The spectrum at rest is empty.
+        active = slice(None) if j else slice(0)
+        curve(spectrum, 0, k[active], instant[j, active], 'Instantaneous')
+        line(spectrum, k[active], mean[j, active], 2, 'Trailing mean', lw=1.8)
+
+    movie('tut_mmt_cascade', 'A random force feeds four waves',
+          'The focusing envelope grows from rest. Compare times 0.50 and 8.00. '
+          'The instantaneous and trailing spectra spread from the ochre band at '
+          'two and three into the purple sink from thirteen onwards.',
+          len(t), (2, 32), (1, 1), draw, keep_paper=True)
+
+
 if __name__ == '__main__':
     breathers()
     cutoff()
@@ -318,3 +416,7 @@ if __name__ == '__main__':
     flume_movie()
     current_movie()
     exchange_movie()
+    with plt.rc_context({'axes.unicode_minus': True}):
+        mmt_balance()
+        mmt_signs()
+        mmt_movie()

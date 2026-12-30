@@ -1,11 +1,11 @@
 // Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
 #import "/WaterWaveDocs/manual.typ": *
 #pagebreak(weak:true)
-= Four worked tutorials <tutorials>
+= Five worked tutorials <tutorials>
 
-What would a gauge record when a wave group focuses, crosses a slope, meets a current or exchanges energy with a second harmonic? The figures below follow these changes at selected instants or stations. The online tutorials show the motion between them.
+What would a gauge record when a wave group focuses, crosses a slope, meets a current or exchanges energy with a second harmonic? How much action reaches the short waves when a random force feeds only four modes? The figures follow the waves at selected instants or stations. The online tutorials show the motion between them.
 
-Run the five parts of each tutorial in order in a fresh Julia session with `WaveEnvelopes`, `LinearAlgebra` and `WaterWaveBase`. The ordering of Fourier modes depends on the model. Use #name("envelope") to recover the envelope on the grid and #name("surface_elevation") to reconstruct the water surface.
+Run the five parts of each tutorial in order in a fresh Julia session with `WaveEnvelopes`, `LinearAlgebra`, `Random` and `WaterWaveBase`. The ordering of Fourier modes depends on the model. Use #name("envelope") to recover the envelope on the grid and #name("surface_elevation") to reconstruct the water surface.
 
 == Focusing, model choice and band cutoffs <tutorial-focusing>
 
@@ -151,3 +151,56 @@ For an opposing speed approaching 0.15 m/s, the root mean square amplitude grows
 #example("tut_resonances-5")
 
 *Before using another spectrum.* Set the fluid properties and gravity in consistent units. Compare wind with each phase speed. Distinguish the loss of action from a shift of the mean. Evaluate both detunings before choosing the second field. Check the frame and pulse velocity together, then compare both profiles as well as the invariants.
+
+#pagebreak(weak:true)
+== Random seas, forced balances, and wave-turbulence cascades <tutorial-mmt-turbulence>
+
+Can a sea lose as much action as it receives and still send too little to the unforced waves? In this experiment the coarsest step balances the totals to within two per cent but misses about half the loss outside the driven band. All quantities are dimensionless. The figures use Julia 1.13.6. Random draws can change with the Julia version.
+
+*Predict the action and reverse the sea.* Take the periodic interval of length $2π$ with 31 modes, frequency $sqrt(abs(k))$ and a local cubic interaction. The equation and invariants follow #cite(<Majda1997>, supplement:[pp. 11–12]). The signs follow #cite(<Zakharov2001>, supplement:[pp. 575–576]). Begin with $λ=+1$.
+
+Give each of the modes $±2,±3$ action $0.01$. Opposite momenta cancel. With fixed moduli every draw has action $0.04$. With circular Gaussian coefficients this is the expected total and individual powers fluctuate. Compare #cite(<Longuet-Higgins1957>, supplement:[pp. 322–323]) and #cite(<Nazarenko2011>, supplement:[pp. 58–59]) with @draw.
+
+#example("tut_mmt_turbulence-1")
+
+The first leg must move the wave. The exact symmetry #name("reverse_flow!") conjugates the physical field. Advancing twice with a reversal after each leg tests the numerical return as well as the invariants in @grid. The unforced default uses the generalised integrating factor of #cite(<Krogstad2005>, supplement:[p. 81]).
+
+*Feed four modes from rest.* Apply growth $0.025$ and independent noise of amplitude $0.06$ to the same four modes. Give every mode the amplitude loss $γ_k=0.25+(k\/13)^4$. The fourth power removes short waves rapidly. The gain and loss follow #cite(<Majda1997>, supplement:[p. 16, equation (2.11)]). We add noise separately.
+
+At rest growth acts on zero. By the Itô formula of #cite(<Gardiner2004>, supplement:[pp. 83–84 and 96]), each noisy mode contributes $σ^2$ to the conditional mean action rate and $sqrt(abs(k))σ^2$ to the energy rate in @balances. Thus the predicted action input is $4 times 0.06^2 = 0.0144$.
+
+#example("tut_mmt_turbulence-2")
+
+With noise, use a fixed positive step. The default `LawsonDP54()` combines the integrating factor of #cite(<Lawson1967>, supplement:[pp. 372–373]) and the pair of #cite(<Dormand1980>, supplement:[p. 23]). The positive mean of #name("transfer") summed over $abs(k) gt.eq.slant 13$ measures action entering the short waves through interaction alone (@direction).
+
+*Catch two misleading averages.* Sum $2γ_k abs(a_k)^2$ over every unforced mode, including long waves, to obtain the outer loss. At stationarity mean input balances total loss. This leaves the division of the loss among modes undetermined.
+
+#drawing("tut_mmt_balance", placement:none, width:100%, caption:[The pale lines show rates on one path at step one quarter. Bold lines show cumulative means, with outer loss magnified 500 times at left. At right the squares compare total loss with input from time 20 to 180. The diamonds divide outer loss by its finest estimate. Bars show one standard error in the numerator. The paired symbols are offset for clarity.]) <fig-tut_mmt_balance>
+
+Use seeds 1 to 64 and observe every four time units at every step size. Give the endpoints of each window half weight. Compute a mean on each path before estimating the standard error across paths. The same seed with a different step need not give the same noise history.
+
+#block(breakable:false)[#example("tut_mmt_turbulence-3")]
+
+Halving the step from four to two nearly doubles the outer loss. Even at step two the first four time units give only about a tenth of the late value. This early estimate uses just the two endpoints during filling.
+
+#pagebreak(weak:true)
+*Halve the step and move the window.* Compare times 20 to 100 with 100 to 180. Subtract mean net input from the change in action per unit time as in @residual. The endpoint change accounts for action stored during filling. Scale both residuals by the late mean input.
+
+For a separate check, suppress interaction and growth. Give each independent mode the same decay $ν$ and noise $σ$. Rotation leaves power unchanged. The Ornstein–Uhlenbeck variance from rest is $σ^2(1-exp(-2ν t))\/(2ν)$ by #cite(<Gardiner2004>, supplement:[pp. 106–107, equations (4.4.22) and (4.4.29)]). Each power is exponential, so the standard error of the mean is the exact power divided by $sqrt(8191)$.
+
+#example("tut_mmt_turbulence-4")
+
+The two finest outer losses agree within the chosen fifteen per cent tolerance. The coarse discrepancy exceeds three times the sum of the two standard errors. For a tighter decision, add independent starts, lengthen the windows and repeat with closer observations.
+
+#pagebreak(weak:true)
+*Change only the sign in a stronger sea.* Raise the noise to $0.2$ for both signs. Use seed 2 and step $1\/16$ in each run. Compare focusing $λ=-1$ with defocusing $λ=+1$. The first ten time units of the focusing run show how the short waves appear.
+
+Evaluate the same Fourier sum on four times as many points to locate narrow peaks. Omit the repeated endpoint from spatial means. Choose the largest sampled focusing peak between times 20 and 60, then inspect both waves at that time. To judge the whole interval, average the normalised spatial fourth moment $⟨abs(ψ)^4⟩_x \/ ⟨abs(ψ)^2⟩_x^2$ over all saved times in it.
+
+#example("tut_mmt_turbulence-5")
+
+*Before interpreting a cascade.* Report the periodic length, mode cutoff, forcing and damping bands, noise convention and seeds. Repeat on a wider grid at fixed physical wavenumbers. Refine the step and observation interval separately, compare disjoint windows and report uncertainty across starts. Measure the flux across several cuts as in @small before fitting a slope. This short band shows transfer but cannot establish an inertial-range exponent.
+
+#animation("tut_mmt_cascade", placement:none, width:93%, caption:[The focusing sea starts at rest. Compare times 0.50 and 8.00. The dotted curve averages up to the last 32 samples. Action spreads from the ochre band at two and three to the purple sink at thirteen and above. The online animation starts with an empty spectrum because zero has no logarithm.]) <fig-tut_mmt_cascade>
+
+#drawing("tut_mmt_focus_defocus", placement:none, width:97%, caption:[The square marks the selected focusing peak. The right panel averages the powers of opposite modes per direction over the full late interval. Both signs populate the short waves, with more action there for the focusing sign in this run.]) <fig-tut_mmt_focus_defocus>

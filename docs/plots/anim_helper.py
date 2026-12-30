@@ -21,7 +21,8 @@ def fig_to_rgb(fig):
     return np.ascontiguousarray(buf[:, :, :3])
 
 
-def save_gif(frames, path, fps=16, end_hold_ms=0, max_colors=64, dither=False):
+def save_gif(frames, path, fps=16, end_hold_ms=0, max_colors=64, dither=False,
+             preserve_background=False):
     """Save a sequence of uint8 RGB arrays as an optimized looping house-style GIF.
 
     Parameters
@@ -39,6 +40,8 @@ def save_gif(frames, path, fps=16, end_hold_ms=0, max_colors=64, dither=False):
         Palette size (48-64 for 1D curves, 96-128 for 2D contour/field plots).
     dither : bool
         Enable Bayer/Sierra dithering (False for crisp 1D line art, True for smooth 2D colormaps).
+    preserve_background : bool
+        Keep the exact paper colour at the upper left of the first frame.
     """
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -66,6 +69,14 @@ def save_gif(frames, path, fps=16, end_hold_ms=0, max_colors=64, dither=False):
         Image.fromarray(fr, mode="RGB").quantize(palette=palette_img, dither=dither_mode)
         for fr in frames
     ]
+
+    if preserve_background:
+        # Median cut can merge the paper with nearby antialiasing shades.
+        palette = paletted[0].getpalette()
+        start = 3 * paletted[0].getpixel((0, 0))
+        palette[start:start+3] = frames[0][0, 0].tolist()
+        for frame in paletted:
+            frame.putpalette(palette)
 
     with tempfile.TemporaryDirectory() as tmp:
         raw_gif = Path(tmp) / "raw.gif"

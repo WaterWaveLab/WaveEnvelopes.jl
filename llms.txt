@@ -28,4 +28,5 @@ For intersecting wave trains choose `CrossingSeas` (1D or 2D, `order=3|4`). For 
 - [Tutorial 2: Two-dimensional packets, wave flumes and shoaling](docs/src/tutorial-flume.md)
 - [Tutorial 3: Crossing seas, vorticity and currents](docs/src/tutorial-ocean.md)
 - [Tutorial 4: Wind, viscosity, surface tension and quadratic resonances](docs/src/tutorial-resonances.md)
+- [Tutorial 5. Random seas, forced balances, and wave-turbulence cascades](docs/src/tutorial-mmt-turbulence.md)
 - [Public exports](src/WaveEnvelopes.jl)

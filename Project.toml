@@ -3,7 +3,7 @@
 name = "WaveEnvelopes"
 uuid = "a0308b35-836b-4027-8b8a-1973adc92b87"
 authors = ["Dr. Denys Dutykh <contact@waterwavelab.org>"]
-version = "0.1.1"
+version = "0.1.2"
 license = "AGPL-3.0-only"
 
 [deps]

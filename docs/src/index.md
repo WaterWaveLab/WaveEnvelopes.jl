@@ -30,9 +30,9 @@ The carrier and the two initial neighbours have total action `Q = 1.00005`. With
 
 The vector `a` holds complex Fourier coefficients. The call [`evolve!`](@ref) replaces them in place. Use `copy(a)` before advancing to keep the initial state. The samples are separate vectors. See [first](@manual) for the distinction between a growing disturbance and a rising maximum.
 
-## Work through four guided tutorials
+## Work through five guided tutorials
 
-Four progressive tutorials walk through exact hand checks, model comparisons, regime breakdowns, recovery strategies and boundary exercises. Start with [Tutorial 1 on focusing, model choice and band cutoffs](tutorial-focusing.md), move to [Tutorial 2 on two-dimensional oblique instability, wave-flume fetch and shoaling](tutorial-flume.md), continue to [Tutorial 3 on crossing seas, vorticity and currents](tutorial-ocean.md), and finish with [Tutorial 4 on wind, viscosity, surface tension and quadratic resonances](tutorial-resonances.md).
+Five progressive tutorials walk through exact hand checks, model comparisons, regime breakdowns, recovery strategies and boundary exercises. Start with [Tutorial 1 on focusing, model choice and band cutoffs](tutorial-focusing.md), move to [Tutorial 2 on two-dimensional oblique instability, wave-flume fetch and shoaling](tutorial-flume.md), continue to [Tutorial 3 on crossing seas, vorticity and currents](tutorial-ocean.md), and try [Tutorial 4 on wind, viscosity, surface tension and quadratic resonances](tutorial-resonances.md). In [Tutorial 5 on random seas](tutorial-mmt-turbulence.md), decide whether the right share of the input reaches the short waves even when total input and loss agree.
 
 ## Try two accuracy checks
 

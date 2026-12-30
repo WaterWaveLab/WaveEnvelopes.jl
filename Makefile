@@ -8,7 +8,7 @@ export OPENBLAS_NUM_THREADS = 1
 export MKL_NUM_THREADS = 1
 export JULIA_NUM_THREADS = 1
 export RAYON_NUM_THREADS = 1
-PAGES = index models tutorial-focusing tutorial-flume tutorial-ocean tutorial-resonances growth focus sea balance spectrum repeat water derivation bottom groups choice planar fetch ocean resonances problems reference
+PAGES = index models tutorial-focusing tutorial-flume tutorial-ocean tutorial-resonances tutorial-mmt-turbulence growth focus sea balance spectrum repeat water derivation bottom groups choice planar fetch ocean resonances problems reference
 .NOTPARALLEL:
 .PHONY: docs check tutorials figures measure modulation balances spectra methods depth surface bottom sidebands group choice encounter projection
 docs check:
@@ -18,6 +18,7 @@ tutorials:
 	$(JULIA) --startup-file=no --project=. docs/examples/tut_flume.jl
 	$(JULIA) --startup-file=no --project=. docs/examples/tut_ocean.jl
 	$(JULIA) --startup-file=no --project=. docs/examples/tut_resonances.jl
+	$(JULIA) --startup-file=no --project=. docs/examples/tut_mmt_turbulence.jl
 measure: modulation balances spectra methods depth surface bottom sidebands group choice encounter projection figures
 methods:
 	$(JULIA) --startup-file=no --project=. docs/measure.jl

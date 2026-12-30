@@ -1,9 +1,9 @@
 # Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
-# Use the same initial states and numerical checks as the four worked examples.
+# Use the same initial states and numerical checks as the five worked examples.
 using WaveEnvelopes
 using LinearAlgebra: norm
 
-for name in ("focusing", "flume", "ocean", "resonances")
+for name in ("focusing", "flume", "ocean", "resonances", "mmt_turbulence")
     include(joinpath(@__DIR__, "..", "examples", "tut_$name.jl"))
 end
 
@@ -151,12 +151,45 @@ function resonances(dir)
     record(dir, "ripple", 100surface_nodes(p)[1:201], 1000η[1:201, :])
 end
 
+function mmt(dir)
+    times = 0:1/4:40
+    rates = tut5_rates.(Ref(tut5_p), tut5_fill[eachindex(times)])
+    record(dir, "mmt_fill", times, getproperty.(rates, :input),
+           getproperty.(rates, :total), getproperty.(rates, :outer))
+    trials = [tut5_coarse, tut5_half, tut5_one, tut5_mid, tut5_fine]
+    record(dir, "mmt_steps", [4, 2, 1, 1/2, 1/4],
+           [r.total/r.input for r in trials], getproperty.(trials, :outer),
+           getproperty.(trials, :se))
+
+    # Average the two signed powers per direction. Never double the mean mode.
+    k = 1:tut5_box.points÷2
+    function fold(path)
+        n = abs2.(stack(path.a))
+        spectrum = (n[k .+ 1, :] + n[end:-1:end-length(k)+1, :]) / 2
+        @assert 2sum(spectrum; dims=1) + n[1:1, :] ≈ sum(n; dims=1)
+        spectrum
+    end
+    plus, minus = fold(tut5_plus), fold(tut5_minus)
+    late(n) = vec(sum(n[:, tut5_late]; dims=2)) / length(tut5_late)
+    record(dir, "mmt_spectra", k, late(plus), late(minus))
+    record(dir, "mmt_event", tut5_x, tut5_plus.u[:, tut5_j], tut5_minus.u[:, tut5_j])
+
+    # Use every solver step for the trailing mean, including the current frame.
+    frames = 1:4:161
+    @assert tut5_times[frames] == 0:1/4:10
+    average(j) = vec(sum(minus[:, max(1, j-31):j]; dims=2)) / min(j, 32)
+    record(dir, "mmt_times", tut5_times[frames])
+    record(dir, "mmt_wave", tut5_x, tut5_minus.u[:, frames])
+    record(dir, "mmt_modes", k, minus[:, frames], stack(average, frames))
+end
+
 function samples(dir)
     breathers(dir)
     focusing(dir)
     flume(dir)
     ocean(dir)
     resonances(dir)
+    mmt(dir)
 end
 
 if abspath(PROGRAM_FILE) == @__FILE__

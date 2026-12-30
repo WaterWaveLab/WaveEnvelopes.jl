@@ -23,13 +23,13 @@ Open [the book](build/manual.pdf) or [the first page](build/index.html). Each HT
 
 ## Run the tutorials
 
-Run `make tutorials` to check all four tutorials, each in a fresh Julia session. Run `make figures` to compute the illustrations and animations. The program in [tutorials.jl](plots/tutorials.jl) samples each experiment, and [tutorials.py](plots/tutorials.py) draws both the moving waves and the three views printed in the manual from those same samples. The temporary tables disappear when the command finishes.
+Run `make tutorials` to check all five tutorials, each in a fresh Julia session. To repeat just the random sea and its action balance, run `julia --project=. docs/examples/tut_mmt_turbulence.jl`. Run `make figures` to compute the illustrations and animations. The program in [tutorials.jl](plots/tutorials.jl) samples each experiment, and [tutorials.py](plots/tutorials.py) draws both the moving waves and the selected views printed in the manual from those same samples. The temporary tables disappear when the command finishes.
 
 Run `julia --project=. docs/examples/focusing.jl` to test the grid and time tolerance against a known complex wave. The command `make modulation` uses the same functions to write the exact profiles in `breather.csv` and the errors on 21 grids at three tolerances in `focus_error.csv`. Run `julia --project=. docs/examples/filter.jl` to test a spectral cutoff against synthetic measurements. Both scripts run from the WaveEnvelopes directory.
 
 ## Repeat the measurements
 
-Use `make measure` for the complete set of short experiments and plots. The individual targets below allow a partial run. The figures need Python with NumPy, Matplotlib and Pillow. Keep `gifsicle` on the search path to compress each animation below the 650 kB limit. The figures use the supplied house style. The numerical examples use Julia 1.13.5, NumPy 2.3.5 and Matplotlib 3.10.7 for the calculations and plots. Random draws and the later stages of a sea can change with the numerical environment.
+Use `make measure` for the complete set of short experiments and plots. The individual targets below allow a partial run. The figures need Python with NumPy, Matplotlib and Pillow. Keep `gifsicle` on the search path to compress each animation below the 650 kB limit. The figures use the supplied house style. The calculations use Julia 1.13.5 except for Tutorial 5, which uses Julia 1.13.6. The plots use NumPy 2.3.5 and Matplotlib 3.10.7. Random draws and the later stages of a sea can change with the numerical environment.
 
 ```sh
 make modulation

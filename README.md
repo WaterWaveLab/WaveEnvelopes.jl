@@ -18,7 +18,7 @@ resonances choose `CrossingSeas`, `VorticityEnvelope`, `CurrentEnvelope`,
 
 The [book](https://waterwavelab.org/docs/WaveEnvelopes/manual.pdf) derives
 all equations, stability laws and conserved fluxes. The
-[pages](https://waterwavelab.org/docs/WaveEnvelopes/) add four progressive
+[pages](https://waterwavelab.org/docs/WaveEnvelopes/) add five progressive
 tutorials and runnable examples for every public call.
 
 ## Install
@@ -58,8 +58,10 @@ maximum(abs, envelope(p, a))
 The solver updates `a` in place as normalised Fourier coefficients
 `fft(ψ)/n`. Supply a function, constant or grid vector to `coefficients`,
 and reconstruct physical surfaces with `surface_elevation`. To work through
-complete physics and numerical checks, run any of the four guided tutorials
-under `docs/examples/tut_*.jl` or start with the
+complete physics and numerical checks, run any of the five guided tutorials
+under `docs/examples/tut_*.jl`, including the new
+[random sea and its action balance](docs/src/tutorial-mmt-turbulence.md).
+For a shorter example, try the
 [exact breather](docs/examples/focusing.jl) and the
 [short-wave experiment](docs/examples/filter.jl).
 

@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 0.1.2
+
+- Add a fifth five-act worked tutorial (`tutorial-mmt-turbulence`, synchronized between the online documentation and the Typst manual) covering random-phase seas, exact time reversal, forced–damped `MajdaMcLaughlinTabak` stochastic balances, the coarse-step false-balance trap, and focusing versus defocusing regimes, paired with two static vector illustrations (`tut_mmt_balance` and `tut_mmt_focus_defocus`) and a synchronized 41-frame cascade animation (`tut_mmt_cascade`).
+
 ## 0.1.1
 
 - Add five new static SVG illustrations (`tut_breathers`, `tut_oblique`, `tut_crossing`, `tut_cutoff`, and `tut_wind`) and four synchronized wave animations (`tut_focus_motion`, `tut_shoaling`, `tut_blocking`, and `tut_exchange`) as looping GIFs for the online documentation paired with multi-panel static key-frame SVG montages in the Typst manual across all four tutorials (`tutorial-focusing`, `tutorial-flume`, `tutorial-ocean`, and `tutorial-resonances`).
