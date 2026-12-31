@@ -60,7 +60,7 @@ The solver updates `a` in place as normalised Fourier coefficients
 and reconstruct physical surfaces with `surface_elevation`. To work through
 complete physics and numerical checks, run any of the five guided tutorials
 under `docs/examples/tut_*.jl`, including the new
-[random sea and its action balance](docs/src/tutorial-mmt-turbulence.md).
+[random sea and its action balance](https://waterwavelab.org/docs/WaveEnvelopes/tutorial-mmt-turbulence.html).
 For a shorter example, try the
 [exact breather](docs/examples/focusing.jl) and the
 [short-wave experiment](docs/examples/filter.jl).
